@@ -1,20 +1,28 @@
-ANARCHY **0.1.331.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.332.0** · Windows x64 · Dalamud API 15
 
-The plugin installer now lists **ANARCHY** as the author. The built-in API fallback
-also uses the hosted venue backend when no API URL is supplied by configuration
-or the launcher environment. Gameplay, features, controls and the ANARCHY window
-theme are unchanged. Existing component credits, license texts and the original
-client's proprietary status remain intact.
+This release fixes the description and punchline inside the plugin package so
+they match the installer feed. The author remains **ANARCHY**.
+
+Description:
+
+> Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.
+
+Punchline:
+
+> Games, music and venue tools for FFXIV.
+
+Runtime code, gameplay, features, controls and the ANARCHY window theme are
+unchanged. Existing component credits, license texts and the original client's
+proprietary status remain intact. This version is higher than `0.1.331.0` so the
+normal plugin update flow can deliver the corrected package metadata.
 
 Hosted endpoint defaults remain:
 
 - Venue API and portal: **https://aportal.grenny.lol**
 - Install/update feed: **https://anarchgith.grenny.lol/repo.json**
 
-Add the feed in Dalamud settings, then install or update ANARCHY through
-`/xlplugins`. The new version is higher than the earlier `0.1.330.0` releases;
-keep your configuration and saves during the update. All previous release assets
-remain unchanged.
+Use `ANARCHY.zip` under tag `v0.1.332.0`. Keep your configuration and saves when
+updating; all previous release assets remain unchanged.
 
 Manual feed fallback:
 
@@ -22,13 +30,11 @@ Manual feed fallback:
 https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json
 ```
 
-The client download is `ANARCHY.zip` under tag `v0.1.331.0`. Shared venue features
-use the independent ANARCHY backend. Original NEON assets, PsyDoom disc files and
-the Liminascent game are installed separately; browser games remain author-hosted.
-Profiles, saves, imported music and account credentials are excluded.
+Original NEON assets, PsyDoom disc files and the Liminascent game are installed
+separately; browser games remain author-hosted. Applicable component notices
+and corresponding source remain supplied. Profiles, saves, imported music and
+account credentials are excluded.
 
-Applicable notices and corresponding component source remain available. See
-the repository's credits and source-access documentation. Final package hashes
-and package verification status are recorded in `release-manifest.json` and
-`SHA256SUMS.txt` when the verified package is prepared. Local feed-service tests
-do not establish physical FFXIV acceptance.
+Final package hashes and verification status are recorded in
+`release-manifest.json` and `SHA256SUMS.txt` when the verified package is prepared.
+Feed-service checks alone do not establish physical FFXIV acceptance.

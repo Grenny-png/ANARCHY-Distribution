@@ -3,15 +3,15 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.331.0",
-    "Description": "ANARCHY venue companion with native games, music and media controls. Connects to the independent ANARCHY venue backend; original external game assets are installed separately.",
+    "AssemblyVersion": "0.1.332.0",
+    "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Venue games, music and media in one ANARCHY console.",
+    "Punchline": "Games, music and venue tools for FFXIV.",
     "Tags": [
       "venue",
       "stagehand",
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Updated the installer author listing to ANARCHY and the built-in API fallback to the hosted venue backend. Packaged hosted endpoints, gameplay, features and controls are unchanged.",
+    "Changelog": "Updated the packaged plugin description and punchline to match the installer listing. Runtime code, gameplay, controls and hosted endpoints are unchanged.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
-    "LastUpdate": 1797626966,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.332.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.332.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.332.0/ANARCHY.zip",
+    "LastUpdate": 1797627908,
     "AcceptsFeedback": false
   }
 ]
