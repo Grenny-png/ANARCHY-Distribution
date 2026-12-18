@@ -23,10 +23,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip",
-    "LastUpdate": 1797582433,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
+    "LastUpdate": 1797583734,
     "AcceptsFeedback": false
   }
 ]

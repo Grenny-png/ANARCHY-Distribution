@@ -5,24 +5,24 @@
   "internalName": "ANARCHY",
   "platform": "Windows x64",
   "publicRepository": "https://github.com/Grenny-png/ANARCHY-Distribution",
-  "feedUrl": "https://gith.anarch.buzz/repo.json",
-  "feedAlias": "https://gith.anarch.buzz/plugin/repo.json",
+  "feedUrl": "https://anarchgith.grenny.lol/repo.json",
+  "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
-  "backendUrl": "https://anarch.buzz",
+  "backendUrl": "https://aportal.grenny.lol",
   "releaseTag": "v0.1.330.0",
   "clientAssemblySha256": "24d7c7b2bc84c9f0b4a0bd2761119f29f5bdb8c6b566ee71f73ed61f7feac8ae",
   "assets": [
     {
-      "name": "ANARCHY-anarch-buzz.zip",
-      "sha256": "b473e2388528714d583765cbe2bca31ae4d139c5d740501d42e8f0c5d3e8cbae",
-      "bytes": 343321536,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip"
+      "name": "ANARCHY-grenny.zip",
+      "sha256": "0a3681277ae5285e985cf7f15ba53ff87de1b18670bd61b0a5bce334069f68b0",
+      "bytes": 343321550,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip"
     },
     {
-      "name": "SHA256SUMS-anarch-buzz.txt",
-      "sha256": "fd06ba1938a68e9002043bd54755ad7819df94d9fd925ceefbae322c723b9529",
-      "bytes": 283,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/SHA256SUMS-anarch-buzz.txt"
+      "name": "SHA256SUMS-grenny.txt",
+      "sha256": "ed5cf98871edcd338e7b9a2fb85ec92354e8466a3fa590f4191f49a650dd8e3a",
+      "bytes": 278,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/SHA256SUMS-grenny.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
@@ -65,9 +65,9 @@
     "blanketApplicationLicenseAssigned": false
   },
   "domainCorrection": {
-    "previousPublishedAsset": "ANARCHY.zip",
-    "previousPublishedSha256": "22281ce6f6903ce5bd31e46fc89a4ac1f2002a8d174e6df4f9d42c6365c97548",
-    "previousAssetUnmodified": true,
+    "basePublishedAsset": "ANARCHY-anarch-buzz.zip",
+    "basePublishedSha256": "b473e2388528714d583765cbe2bca31ae4d139c5d740501d42e8f0c5d3e8cbae",
+    "allPreviousAssetsUnmodified": true,
     "changedPackageEntries": [
       "ANARCHY.server.json",
       "PUBLIC-DISTRIBUTION.md"

@@ -11,10 +11,10 @@ The release includes the default `ANARCHY.server.json` beside `ANARCHY.dll`:
 
 ```json
 {
-  "apiBaseUrl":"https://anarch.buzz",
-  "portalBaseUrl":"https://anarch.buzz/",
-  "feedUrl":"https://anarch.buzz/api/feed",
-  "updateFeedUrl":"https://gith.anarch.buzz/repo.json"
+  "apiBaseUrl":"https://aportal.grenny.lol",
+  "portalBaseUrl":"https://aportal.grenny.lol/",
+  "feedUrl":"https://aportal.grenny.lol/api/feed",
+  "updateFeedUrl":"https://anarchgith.grenny.lol/repo.json"
 }
 ```
 
