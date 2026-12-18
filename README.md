@@ -3,7 +3,7 @@
 Install and update the ANARCHY venue plugin through this custom Dalamud feed:
 
 ```text
-https://gith.anarch.xyz/repo.json
+https://gith.anarch.buzz/repo.json
 ```
 
 1. Start FFXIV through XIVLauncher with Dalamud enabled.
@@ -17,7 +17,7 @@ to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases
 not committed to this Git tree.
 
 The independent venue API and portal are configured at
-[anarch.xyz](https://anarch.xyz). The install feed serves downloads separately;
+[anarch.buzz](https://anarch.buzz). The install feed serves downloads separately;
 the venue backend handles accounts, venues and multiplayer. Both services must
 be deployed and reachable for their respective features. See
 [dependencies and setup](DEPENDENCIES.md).
@@ -37,6 +37,10 @@ by this release. Keep your configuration and saves when updating.
 The first feed release has the same `0.1.330.0` version as the current local
 development build; an equal version is not a newer update. Later releases must
 increment the assembly and feed version together.
+If you installed the earlier package with the incorrect domain, use the corrected
+`ANARCHY-anarch-buzz.zip` release or update only `ANARCHY.server.json` to the
+addresses documented here. An equal-version feed entry does not automatically
+replace an existing installation's endpoint configuration.
 
 See [credits](CREDITS.md), [component source access](SOURCES.md), and
 [release hashes](release-manifest.json). Existing original-author and dependency

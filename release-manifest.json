@@ -5,36 +5,36 @@
   "internalName": "ANARCHY",
   "platform": "Windows x64",
   "publicRepository": "https://github.com/Grenny-png/ANARCHY-Distribution",
-  "feedUrl": "https://gith.anarch.xyz/repo.json",
-  "feedAlias": "https://gith.anarch.xyz/plugin/repo.json",
+  "feedUrl": "https://gith.anarch.buzz/repo.json",
+  "feedAlias": "https://gith.anarch.buzz/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
-  "backendUrl": "https://anarch.xyz",
+  "backendUrl": "https://anarch.buzz",
   "releaseTag": "v0.1.330.0",
   "clientAssemblySha256": "24d7c7b2bc84c9f0b4a0bd2761119f29f5bdb8c6b566ee71f73ed61f7feac8ae",
   "assets": [
     {
-      "name": "ANARCHY.zip",
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY.zip",
-      "bytes": 343321518,
-      "sha256": "22281ce6f6903ce5bd31e46fc89a4ac1f2002a8d174e6df4f9d42c6365c97548"
+      "name": "ANARCHY-anarch-buzz.zip",
+      "sha256": "b473e2388528714d583765cbe2bca31ae4d139c5d740501d42e8f0c5d3e8cbae",
+      "bytes": 343321536,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip"
+    },
+    {
+      "name": "SHA256SUMS-anarch-buzz.txt",
+      "sha256": "fd06ba1938a68e9002043bd54755ad7819df94d9fd925ceefbae322c723b9529",
+      "bytes": 283,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/SHA256SUMS-anarch-buzz.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/PsyDoom-native-source.zip",
+      "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/UnityDoorstop-v4.6.0-source.zip",
+      "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7"
-    },
-    {
-      "name": "SHA256SUMS.txt",
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/SHA256SUMS.txt",
-      "bytes": 271,
-      "sha256": "50deb77b20b0e0dd1e13d279958983ec1d10667df876aaee1e5230a22ff278eb"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "distributionChanges": {
@@ -52,7 +52,8 @@
     "productionVerifyToolsPassed": true,
     "productionVerifyToolsChecks": 11,
     "recursiveArchiveAndPrivateStateAuditPassed": true,
-    "physicalFFXIVAcceptance": false
+    "physicalFFXIVAcceptance": false,
+    "domainAndDownloadRouteChecksPassed": 3
   },
   "componentSourceAccess": {
     "matchingLocalArchives": [
@@ -62,5 +63,15 @@
     "additionalAdaptersEmbeddedInClient": true,
     "libmpvAndYtDlp": "Pinned external source/build locations retained in notices and SOURCES.md; no complete matching local source archive verified.",
     "blanketApplicationLicenseAssigned": false
+  },
+  "domainCorrection": {
+    "previousPublishedAsset": "ANARCHY.zip",
+    "previousPublishedSha256": "22281ce6f6903ce5bd31e46fc89a4ac1f2002a8d174e6df4f9d42c6365c97548",
+    "previousAssetUnmodified": true,
+    "changedPackageEntries": [
+      "ANARCHY.server.json",
+      "PUBLIC-DISTRIBUTION.md"
+    ],
+    "runtimeBinaryCodeUnchanged": true
   }
 }

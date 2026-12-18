@@ -11,8 +11,8 @@ PsyDoom's unused upstream demo/map/audio extras. The retained PsyDoom
 engine/dependency/build/bridge source is unchanged. Packaged runtime file maps
 were updated for those removals, and build-machine destination/timestamp
 metadata was removed from the Cinema provenance file. The authorized server
-configuration now selects `https://anarch.xyz` for the API/portal and
-`https://gith.anarch.xyz/repo.json` for the update feed. These are distribution
+configuration now selects `https://anarch.buzz` for the API/portal and
+`https://gith.anarch.buzz/repo.json` for the update feed. These are distribution
 and endpoint changes; gameplay, controls and runtime binary code are unchanged.
 
 Component licenses and applicable corresponding source archives remain supplied.

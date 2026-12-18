@@ -22,7 +22,7 @@ test('Primary and compatibility feeds return the same checked identity', async (
   assert.equal(plugin.InternalName, 'ANARCHY');
   assert.equal(plugin.AssemblyVersion, '0.1.330.0');
   assert.equal(plugin.DalamudApiLevel, 15);
-  assert.equal(plugin.DownloadLinkInstall, 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY.zip');
+  assert.equal(plugin.DownloadLinkInstall, 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip');
 });
 
 test('HEAD returns metadata without a response body', async () => {
@@ -47,14 +47,26 @@ test('Health reports only public service status and is not cached', async () => 
 
 test('Download routes redirect only to fixed public release assets', async () => {
   for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/', '/releases/latest/']) {
-    const response = await fetch(base + prefix + 'ANARCHY.zip?url=https://example.com', { redirect: 'manual' });
+    const response = await fetch(base + prefix + 'ANARCHY-anarch-buzz.zip?url=https://example.com', { redirect: 'manual' });
     assert.equal(response.status, 307);
-    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY.zip');
+    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip');
+  }
+});
+
+test('Corrected buzz domain and historical download aliases use the new immutable asset', async () => {
+  const page = await (await fetch(base + '/')).text();
+  assert.match(page, /https:\/\/gith\.anarch\.buzz\/repo\.json/);
+  assert.match(page, /https:\/\/anarch\.buzz/);
+  assert.doesNotMatch(page, /anarch\.xyz/);
+  for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/', '/releases/latest/']) {
+    const response = await fetch(base + prefix + 'ANARCHY.zip', { redirect: 'manual' });
+    assert.equal(response.status, 307);
+    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-anarch-buzz.zip');
   }
 });
 
 test('Unknown paths, release assets and private directories are never served', async () => {
-  for (const path of ['/unknown', '/.git/config', '/_release/ANARCHY.zip', '/_verification/Prepare-Distribution.py', '/server.mjs', '/releases/v9.9.9.9/ANARCHY.zip', '/releases/latest/private.zip', '/%2e%2e/%2e%2e/Windows/win.ini', '/?url=https://example.com/no-proxy']) {
+  for (const path of ['/unknown', '/.git/config', '/_release/ANARCHY-anarch-buzz.zip', '/_verification/Prepare-Distribution.py', '/server.mjs', '/releases/v9.9.9.9/ANARCHY-anarch-buzz.zip', '/releases/latest/private.zip', '/%2e%2e/%2e%2e/Windows/win.ini', '/?url=https://example.com/no-proxy']) {
     const response = await fetch(base + path, { redirect: 'manual' });
     assert.equal(response.status, path.startsWith('/?') ? 200 : 404);
     assert.equal(response.headers.get('location'), null);

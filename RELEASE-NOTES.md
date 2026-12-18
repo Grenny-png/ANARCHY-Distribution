@@ -1,5 +1,10 @@
 ANARCHY **0.1.330.0** · Windows x64 · Dalamud API 15
 
+**Domain correction:** use `anarch.buzz` and `gith.anarch.buzz`. The immutable
+`ANARCHY-anarch-buzz.zip` asset supplies those endpoints. The earlier published
+`ANARCHY.zip` remains historical and is not overwritten. The client assembly and
+gameplay version are unchanged.
+
 The ANARCHY layout now spans the native plugin windows, with the same black/jade
 identity, compact venue pass, queue-first DJ Deck and top Arcade library. Existing
 features, gameplay, controls and runtime binaries are preserved.
@@ -7,7 +12,7 @@ features, gameplay, controls and runtime binaries are preserved.
 Add this custom repository in Dalamud settings:
 
 ```text
-https://gith.anarch.xyz/repo.json
+https://gith.anarch.buzz/repo.json
 ```
 
 Manual fallback if the custom domain is unavailable:
@@ -16,7 +21,7 @@ Manual fallback if the custom domain is unavailable:
 https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json
 ```
 
-The independent venue API/portal is configured at **https://anarch.xyz**. Shared
+The independent venue API/portal is configured at **https://anarch.buzz**. Shared
 venue features require that backend. Original NEON assets, PsyDoom disc files
 and the Liminascent game are installed separately; the browser games remain
 author-hosted. This download contains no original game discs/ROMs, imported
@@ -32,6 +37,6 @@ in the client ZIP. See the repository's credits and source-access documentation.
 
 Package entry/hash checks, recursive privacy checks, the production converter's
 integrity checks and feed-service route tests passed. These automated checks do
-not claim physical FFXIV acceptance. `SHA256SUMS.txt` records download hashes.
+not claim physical FFXIV acceptance. `SHA256SUMS-anarch-buzz.txt` records download hashes.
 This first feed release shares the local development version number; a later
 automatic update must use a higher version.

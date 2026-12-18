@@ -4,19 +4,22 @@ import { pathToFileURL } from 'node:url';
 
 const base = new URL('.', import.meta.url);
 const release = 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/';
-const assetNames = ['ANARCHY.zip', 'PsyDoom-native-source.zip', 'UnityDoorstop-v4.6.0-source.zip', 'SHA256SUMS.txt'];
+const assetNames = ['ANARCHY-anarch-buzz.zip', 'PsyDoom-native-source.zip', 'UnityDoorstop-v4.6.0-source.zip', 'SHA256SUMS-anarch-buzz.txt'];
 const redirects = new Map(assetNames.flatMap(name => [
   [`/releases/v0.1.330.0/${name}`, release + name],
   [`/releases/download/v0.1.330.0/${name}`, release + name],
   [`/releases/latest/${name}`, release + name],
 ]));
+for (const [alias, name] of [['ANARCHY.zip', 'ANARCHY-anarch-buzz.zip'], ['SHA256SUMS.txt', 'SHA256SUMS-anarch-buzz.txt']]) {
+  for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/', '/releases/latest/']) redirects.set(prefix + alias, release + name);
+}
 
 export function createApp() {
   const feed = readFileSync(new URL('repo.json', base));
   const parsed = JSON.parse(feed);
   if (!Array.isArray(parsed) || parsed.length !== 1 || parsed[0].InternalName !== 'ANARCHY' ||
       parsed[0].DalamudApiLevel !== 15 || parsed[0].AssemblyVersion !== '0.1.330.0' ||
-      ['DownloadLinkInstall', 'DownloadLinkUpdate', 'DownloadLinkTesting'].some(key => parsed[0][key] !== release + 'ANARCHY.zip')) {
+      ['DownloadLinkInstall', 'DownloadLinkUpdate', 'DownloadLinkTesting'].some(key => parsed[0][key] !== release + 'ANARCHY-anarch-buzz.zip')) {
     throw new Error('The checked-in ANARCHY feed has unexpected identity or download links.');
   }
   const documents = new Map([
@@ -26,7 +29,7 @@ export function createApp() {
       '/' + name, { body: readFileSync(new URL(name, base)), type: name.endsWith('.json') ? 'application/json; charset=utf-8' : 'text/plain; charset=utf-8' },
     ]),
   ]);
-  const index = Buffer.from(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ANARCHY / INSTALL</title><style>body{background:#080e0d;color:#d8ebe2;font:16px system-ui;margin:8vh auto;padding:24px;max-width:700px;border-top:2px solid #51bd91}h1{letter-spacing:.16em}a{color:#70d5ad}code{overflow-wrap:anywhere}li{margin:12px 0}</style><h1>ANARCHY / INSTALL</h1><p>Dalamud API 15 · Windows x64 · v0.1.330.0</p><p>Add this custom plugin repository in Dalamud settings:</p><p><a href="/repo.json"><code>https://gith.anarch.xyz/repo.json</code></a></p><ul><li><a href="/README.md">Installation</a></li><li><a href="/DEPENDENCIES.md">Backend and separate game assets</a></li><li><a href="https://github.com/Grenny-png/ANARCHY-Distribution/releases/tag/v0.1.330.0">Release downloads</a></li><li><a href="/CREDITS.md">Credits</a> · <a href="/SOURCES.md">Component source</a> · <a href="/release-manifest.json">Hashes</a></li><li><a href="https://anarch.xyz">Venue portal</a></li></ul></html>`);
+  const index = Buffer.from(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ANARCHY / INSTALL</title><style>body{background:#080e0d;color:#d8ebe2;font:16px system-ui;margin:8vh auto;padding:24px;max-width:700px;border-top:2px solid #51bd91}h1{letter-spacing:.16em}a{color:#70d5ad}code{overflow-wrap:anywhere}li{margin:12px 0}</style><h1>ANARCHY / INSTALL</h1><p>Dalamud API 15 · Windows x64 · v0.1.330.0</p><p>Add this custom plugin repository in Dalamud settings:</p><p><a href="/repo.json"><code>https://gith.anarch.buzz/repo.json</code></a></p><ul><li><a href="/README.md">Installation</a></li><li><a href="/DEPENDENCIES.md">Backend and separate game assets</a></li><li><a href="https://github.com/Grenny-png/ANARCHY-Distribution/releases/tag/v0.1.330.0">Release downloads</a></li><li><a href="/CREDITS.md">Credits</a> · <a href="/SOURCES.md">Component source</a> · <a href="/release-manifest.json">Hashes</a></li><li><a href="https://anarch.buzz">Venue portal</a></li></ul></html>`);
   const health = Buffer.from('{"status":"ok","service":"anarchy-distribution","version":"0.1.330.0"}\n');
   return http.createServer((request, response) => {
     const send = (status, body, type = 'text/plain; charset=utf-8', extra = {}) => {
