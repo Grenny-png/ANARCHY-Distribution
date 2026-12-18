@@ -1,8 +1,8 @@
 # Credits and license boundaries
 
-- The original compiled venue client was authored by **ShaalaXIV**. ANARCHY is a
-  local reconstruction and modification. Original notices identify that client
-  as proprietary; dependency licenses do not relicense its recovered code or
+- ANARCHY is a local reconstruction and modification of the original compiled
+  venue client. The original client remains proprietary; dependency licenses
+  do not relicense its recovered code or
   artwork. The main application source stays private.
 - **Arks / ArksDigital** created [Dino Character Sprites v1.1](https://arks.itch.io/dino-characters),
   used under **CC BY 4.0**. The four original PNG sheets are unchanged. ANARCHY

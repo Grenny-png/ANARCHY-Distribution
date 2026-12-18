@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.330.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.331.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -34,13 +34,12 @@ game require separate local assets. The two browser games stay author-hosted.
 Game downloads, ROMs, imported music, personal profiles and saves are not supplied
 by this release. Keep your configuration and saves when updating.
 
-The first feed release has the same `0.1.330.0` version as the current local
-development build; an equal version is not a newer update. Later releases must
-increment the assembly and feed version together.
-If you installed the earlier package with the incorrect domain, use the corrected
-`ANARCHY-grenny.zip` release or update only `ANARCHY.server.json` to the
-addresses documented here. An equal-version feed entry does not automatically
-replace an existing installation's endpoint configuration.
+Version `0.1.331.0` updates the installer author listing to **ANARCHY** and uses a
+higher version than the earlier `0.1.330.0` packages. The built-in API fallback now
+matches the hosted venue API when no API URL is configured. The packaged hosted
+endpoints, gameplay and controls are unchanged. Use `ANARCHY.zip` from the `v0.1.331.0`
+release; previous release assets remain historical and are not overwritten.
+Keep your existing configuration and saves when updating.
 
 See [credits](CREDITS.md), [component source access](SOURCES.md), and
 [release hashes](release-manifest.json). Existing original-author and dependency

@@ -20,9 +20,10 @@ test('Primary and compatibility feeds return the same checked identity', async (
   assert.equal(await second.text(), body);
   const [plugin] = JSON.parse(body);
   assert.equal(plugin.InternalName, 'ANARCHY');
-  assert.equal(plugin.AssemblyVersion, '0.1.330.0');
+  assert.equal(plugin.Author, 'ANARCHY');
+  assert.equal(plugin.AssemblyVersion, '0.1.331.0');
   assert.equal(plugin.DalamudApiLevel, 15);
-  assert.equal(plugin.DownloadLinkInstall, 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip');
+  assert.equal(plugin.DownloadLinkInstall, 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip');
 });
 
 test('HEAD returns metadata without a response body', async () => {
@@ -41,15 +42,15 @@ test('Health reports only public service status and is not cached', async () => 
     const response = await fetch(base + path);
     assert.equal(response.status, 200);
     assert.equal(response.headers.get('cache-control'), 'no-store');
-    assert.deepEqual(await response.json(), { status: 'ok', service: 'anarchy-distribution', version: '0.1.330.0' });
+    assert.deepEqual(await response.json(), { status: 'ok', service: 'anarchy-distribution', version: '0.1.331.0' });
   }
 });
 
 test('Download routes redirect only to fixed public release assets', async () => {
-  for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/', '/releases/latest/']) {
+  for (const prefix of ['/releases/v0.1.331.0/', '/releases/download/v0.1.331.0/', '/releases/latest/']) {
     const response = await fetch(base + prefix + 'ANARCHY-grenny.zip?url=https://example.com', { redirect: 'manual' });
     assert.equal(response.status, 307);
-    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip');
+    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip');
   }
 });
 
@@ -58,10 +59,25 @@ test('Current grenny hosts and historical download aliases use the new immutable
   assert.match(page, /https:\/\/anarchgith\.grenny\.lol\/repo\.json/);
   assert.match(page, /https:\/\/aportal\.grenny\.lol/);
   assert.doesNotMatch(page, /anarch\.xyz/);
-  for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/', '/releases/latest/']) {
+  for (const prefix of ['/releases/v0.1.331.0/', '/releases/download/v0.1.331.0/', '/releases/latest/']) {
     const response = await fetch(base + prefix + 'ANARCHY-anarch-buzz.zip', { redirect: 'manual' });
     assert.equal(response.status, 307);
-    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip');
+    assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip');
+  }
+});
+
+test('Historical release routes stay fixed aliases to the current version', async () => {
+  for (const prefix of ['/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/']) {
+    for (const name of ['ANARCHY.zip', 'ANARCHY-grenny.zip', 'ANARCHY-anarch-buzz.zip']) {
+      const response = await fetch(base + prefix + name, { redirect: 'manual' });
+      assert.equal(response.status, 307);
+      assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip');
+    }
+    for (const name of ['SHA256SUMS.txt', 'SHA256SUMS-grenny.txt', 'SHA256SUMS-anarch-buzz.txt']) {
+      const response = await fetch(base + prefix + name, { redirect: 'manual' });
+      assert.equal(response.status, 307);
+      assert.equal(response.headers.get('location'), 'https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/SHA256SUMS.txt');
+    }
   }
 });
 
@@ -81,5 +97,5 @@ test('Write methods fail and public documents have safe response headers', async
   assert.equal(doc.status, 200);
   assert.equal(doc.headers.get('x-content-type-options'), 'nosniff');
   assert.equal(doc.headers.get('x-frame-options'), 'DENY');
-  assert.match(await doc.text(), /ShaalaXIV/);
+  assert.match(await doc.text(), /original client remains proprietary/i);
 });

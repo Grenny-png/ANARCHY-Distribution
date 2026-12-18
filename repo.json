@@ -1,9 +1,9 @@
 [
   {
-    "Author": "Local reconstruction; original client by ShaalaXIV",
+    "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.330.0",
+    "AssemblyVersion": "0.1.331.0",
     "Description": "ANARCHY venue companion with native games, music and media controls. Connects to the independent ANARCHY venue backend; original external game assets are installed separately.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Unified ANARCHY layout across native windows, with a compact venue pass, queue-first DJ Deck and top Arcade library. Existing controls and gameplay are preserved.",
+    "Changelog": "Updated the installer author listing to ANARCHY and the built-in API fallback to the hosted venue backend. Packaged hosted endpoints, gameplay, features and controls are unchanged.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.330.0/ANARCHY-grenny.zip",
-    "LastUpdate": 1797583734,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.331.0/ANARCHY.zip",
+    "LastUpdate": 1797626966,
     "AcceptsFeedback": false
   }
 ]
