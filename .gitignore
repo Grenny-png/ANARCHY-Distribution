@@ -1,0 +1,5 @@
+_release/
+_verification/
+*.zip
+*.pdb
+*.log

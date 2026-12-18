@@ -1,0 +1,7 @@
+.git/
+_release/
+_verification/
+test/
+*.zip
+*.pdb
+*.log
