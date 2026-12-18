@@ -3,14 +3,14 @@ import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const base = new URL('.', import.meta.url);
-const version = '0.1.332.0';
+const version = '0.1.333.0';
 const tag = `v${version}`;
 const release = `https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/${tag}/`;
 const assetNames = ['ANARCHY.zip', 'PsyDoom-native-source.zip', 'UnityDoorstop-v4.6.0-source.zip', 'SHA256SUMS.txt'];
 const routes = new Map(assetNames.map(name => [name, name]));
 for (const name of ['ANARCHY-grenny.zip', 'ANARCHY-anarch-buzz.zip']) routes.set(name, 'ANARCHY.zip');
 for (const name of ['SHA256SUMS-grenny.txt', 'SHA256SUMS-anarch-buzz.txt']) routes.set(name, 'SHA256SUMS.txt');
-const prefixes = [`/releases/${tag}/`, `/releases/download/${tag}/`, '/releases/latest/', '/releases/v0.1.331.0/', '/releases/download/v0.1.331.0/', '/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/'];
+const prefixes = [`/releases/${tag}/`, `/releases/download/${tag}/`, '/releases/latest/', '/releases/v0.1.332.0/', '/releases/download/v0.1.332.0/', '/releases/v0.1.331.0/', '/releases/download/v0.1.331.0/', '/releases/v0.1.330.0/', '/releases/download/v0.1.330.0/'];
 const redirects = new Map(prefixes.flatMap(prefix => [...routes].map(([name, target]) => [prefix + name, release + target])));
 
 export function createApp() {
