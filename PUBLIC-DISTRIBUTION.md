@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`8b70777cb829e5896a9b77a7c3b33661613343b0d55fd39766e03fc29697df63`.
+`2cb20ede25836c9145c7d613471b147bd754d16d8459ff0e8df2f00154a5f049`.
 
-The native client is version `0.1.343.0`, listed under author **ANARCHY**.
+The native client is version `0.1.344.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -43,6 +43,9 @@ The Slot Bank retains its shared ANARCHY logo watermark.
 Synchronized Room Lighting, server-timed fades, presets and protected room
 binding remain available.
 
-This release improves indoor ceiling-data acquisition and adds precise readiness
-diagnostics. Existing game, audio, stage, API, theme and embedded resource bytes
-are retained. Live color/projection acceptance remains pending a physical retest.
+Specific chandelier readiness diagnostics remain available.
+
+This release improves loaded dynamic-house ceiling capture and successful
+custom Apply acknowledgement. Existing game, audio, stage, API, theme and all
+embedded resource bytes are retained. Live color/projection acceptance remains
+pending a physical retest.

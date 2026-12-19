@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.343.0",
+  "version": "0.1.344.0",
   "dalamudApiLevel": 15,
   "internalName": "ANARCHY",
   "platform": "Windows x64",
@@ -9,31 +9,31 @@
   "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
   "backendUrl": "https://aportal.grenny.lol",
-  "releaseTag": "v0.1.343.0",
+  "releaseTag": "v0.1.344.0",
   "assets": [
     {
       "name": "ANARCHY.zip",
-      "sha256": "085d5bf6f7f74bd751828c8f7d76b1443a0cdac9bd2bafe31e74925638fd6b38",
-      "bytes": 343409617,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.343.0/ANARCHY.zip"
+      "sha256": "41e94972fe0bdb192d02e09bbb0a2075b678fb47f5fb7609a1508ee5b5607e55",
+      "bytes": 343415194,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/ANARCHY.zip"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "c3df946c2a50cdd764c116e24dffe53e4b5ed04787b38e0c2a1572905a2f7ca5",
+      "sha256": "48b41c39a1841f95cd1aa491ea80e25f05bb7d5a73ee3e134f8d5cbe95a52cc6",
       "bytes": 271,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.343.0/SHA256SUMS.txt"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/SHA256SUMS.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
       "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.343.0/PsyDoom-native-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
       "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.343.0/UnityDoorstop-v4.6.0-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "componentSourceAccess": {
@@ -79,28 +79,41 @@
     "chandelierColorIntensityEffectsAndProjection": true,
     "roomBindingAndLocalFollow": true,
     "chandelierCaptureFix": true,
-    "chandelierCaptureDiagnostics": true
+    "chandelierCaptureDiagnostics": true,
+    "dynamicHouseCeilingCapture": true,
+    "successfulCustomApplyAcknowledgement": true
   },
   "packageVerificationPending": false,
   "description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
   "punchline": "Games, music and venue tools for FFXIV.",
   "clientAssembly": {
-    "sha256": "8b70777cb829e5896a9b77a7c3b33661613343b0d55fd39766e03fc29697df63",
-    "version": "0.1.343.0",
+    "sha256": "2cb20ede25836c9145c7d613471b147bd754d16d8459ff0e8df2f00154a5f049",
+    "version": "0.1.344.0",
     "dalamudApiLevel": 15
   },
   "verification": {
     "embeddedResourceCount": 332,
     "allEmbeddedResourceBytesUnchanged": true,
     "packageFeedAndDllMetadataMatch": true,
-    "onlyChandelierCaptureAndDiagnosticsChanged": true,
+    "onlyRoomLightingCaptureAndWriteAcknowledgementChanged": true,
     "legacyTransportMethodsUnchanged": true,
     "blackSteelThemeUnchanged": true,
     "exactAllowedMethods": [
-      "System.Void ANARCHY.Runtime.ChandelierLightingController::Update(System.Boolean,System.String,System.Single,System.Numerics.Vector3,System.Single,System.String)",
+      "System.Int32 ANARCHY.Runtime.ChandelierContext::GetHashCode()",
+      "System.Boolean ANARCHY.Runtime.ChandelierContext::Equals(ANARCHY.Runtime.ChandelierContext)",
       "System.Void ANARCHY.Runtime.NativeChandelierWorld::.ctor(Dalamud.Plugin.Services.IDataManager)",
+      "System.Boolean ANARCHY.Runtime.NativeChandelierWorld::TryContext(ANARCHY.Runtime.ChandelierContext&,FFXIVClientStructs.FFXIV.Client.LayoutEngine.LayoutManager*&,System.String&)",
+      "System.String ANARCHY.Runtime.NativeChandelierWorld::DescribeContext(FFXIVClientStructs.FFXIV.Client.LayoutEngine.LayoutWorld*,FFXIVClientStructs.FFXIV.Client.LayoutEngine.IndoorAreaLayoutData*)",
       "System.Boolean ANARCHY.Runtime.NativeChandelierWorld::TryCapture(ANARCHY.Runtime.ChandelierSnapshot&)",
-      "ANARCHY.Runtime.ChandelierSnapshot ANARCHY.Runtime.NativeChandelierWorld::CaptureOwned(ANARCHY.Runtime.ChandelierContext,System.Collections.Generic.IReadOnlyList`1<System.IntPtr>,System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.UInt32>)"
+      "ANARCHY.Runtime.ChandelierSnapshot ANARCHY.Runtime.NativeChandelierWorld::CaptureOwned(ANARCHY.Runtime.ChandelierContext,System.Collections.Generic.IReadOnlyList`1<System.IntPtr>,System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.UInt32>)",
+      "System.Void ANARCHY.Runtime.NativeChandelierWorld::Walk(FFXIVClientStructs.FFXIV.Client.LayoutEngine.Group.SharedGroupLayoutInstance*,FFXIVClientStructs.FFXIV.Client.LayoutEngine.Group.SharedGroupLayoutInstance*,ANARCHY.Runtime.ChandelierContext,ANARCHY.Runtime.ChandelierSnapshot,System.Collections.Generic.HashSet`1<System.IntPtr>,System.Int32)",
+      "System.Void ANARCHY.Runtime.RoomLightingConnection::SetVenue(System.String)",
+      "System.Boolean ANARCHY.Runtime.RoomLightingConnection::Write(System.Func`3<System.String,System.Threading.CancellationToken,System.Threading.Tasks.Task`1<ANARCHY.Shared.Lighting.RoomLightingResponse>>)",
+      "System.Threading.Tasks.Task ANARCHY.Runtime.RoomLightingConnection::WriteAsync(System.String,System.Int64,System.Int64,System.Threading.CancellationToken,System.Func`3<System.String,System.Threading.CancellationToken,System.Threading.Tasks.Task`1<ANARCHY.Shared.Lighting.RoomLightingResponse>>)",
+      "System.Void ANARCHY.Runtime.RoomLightingConnection::Dispose()",
+      "System.Void ANARCHY.Runtime.RoomLightingDraft::.ctor()",
+      "System.Void ANARCHY.Runtime.RoomLightingPanel::Draw(ANARCHY.Runtime.RoomLightingPanelModel,System.Single)",
+      "System.Void ANARCHY.Runtime.RoomLightingSession::DrawPanel(ANARCHY.Shared.VenueDto,a.Type_02000945,System.Single,System.Boolean)"
     ],
     "changedPackageEntries": 5,
     "otherPackageEntriesUnchanged": 176,

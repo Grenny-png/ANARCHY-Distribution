@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.343.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.344.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -36,11 +36,11 @@ there are no separate game ZIP, script or folder-selection steps. First-time
 preparation shows progress and verifies every original file; later launches
 reuse persistent caches. Character saves and existing game mappings are preserved.
 
-Version `0.1.343.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
+Version `0.1.344.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.343.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.344.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -109,3 +109,13 @@ restoration, stage rigs, background music and native tablet behavior are retaine
 Source-linked native regression fixtures and strict compiled preservation are
 verified separately from physical FFXIV acceptance; live color and projection
 acceptance remain pending.
+
+## Room Lighting recovery
+
+Loaded-house ceiling capture accepts proven current dynamic layouts and uses
+applied floor metadata, valid embedded metadata, or strictly catalog-owned
+active-house fixtures when floor metadata is unavailable. Successful custom
+Apply replies now advance the matching unchanged draft; failed, conflicted or
+newer edits remain intact. Existing room controls, original-value restoration,
+stage rigs, background music and native tablet behavior are retained. Physical
+color and projection acceptance remain pending a separate in-game retest.
