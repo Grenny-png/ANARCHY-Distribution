@@ -1,30 +1,26 @@
-ANARCHY **0.1.335.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.336.0** · Windows x64 · Dalamud API 15
 
-PsyDoom and Liminascent now use the same automatic first-use setup as NEON.
-Players open the cabinet and press Play; no separate game ZIP, installer script
-or path selection is required. The approved packages are downloaded with progress,
-verified against pinned archive and original-file identities, and activated only
-when complete. Interrupted preparation can be retried safely.
+The native plugin now uses the reviewed ANARCHY tablet layout: smoked-black
+glass, jade bevels and emerald controls, with the existing features inside.
 
-All managed game packages coordinate updates to the same installation map, so
-concurrent preparation preserves every game entry. The existing NEON worker is
-unchanged. Game caches persist across client updates, while character saves,
-rebindings and other installed games remain separate and preserved.
+* Bottom-center **Home** returns to the profile and releases captured game input.
+  Running games and room connections are retained; music continues.
+* The top-edge **position lock** is saved and prevents dragging independently
+  of existing game locks and resizing.
+* The side **Do Not Disturb** switch is saved and quiets unsolicited ANARCHY
+  alerts and automatic opening. Pending requests, receipts and manual flows
+  remain available. Radio, DJ, broadcasts and gameplay audio continue.
 
-Arcade helpers reuse XIVLauncher's existing .NET runtime on standard installations;
-the child process receives the runtime location without changing global settings.
-Vampire: No Survivors and Hollow Knight continue to load their original
-author-hosted browser builds. Original controls, mouse capture/Shift+F1 release,
-gameplay, artwork and the ANARCHY theme are unchanged.
+The Companion keeps its size when pages change. Long tool pages scroll inside
+the screen. Game canvases retain their original artwork, aspect and controls.
+The DJ Deck keeps its YouTube paste/import row, queue, decks, crossfader, radio
+switch and cache cleanup. Older portrait Deck placements migrate once.
 
-PsyDoom first use prepares about 414 MB; Liminascent about 167 MB; NEON about 32 MB.
-Subsequent native-game launches reuse the verified cache. The user confirmed
-distribution permission for the exact original packages, including GEC/Doom game
-data. Their component notices and original authorship remain intact.
+Automatic server preparation for the arcade originals is retained, along with
+character saves, rebindings, venue data and existing settings.
 
-Venue API/portal: https://aportal.grenny.lol
-Player feed: https://anarchgith.grenny.lol/repo.json
+Native renderer, geometry, navigation, notification and source-preservation
+checks passed. Physical FFXIV acceptance remains separate from these checks.
 
-Use `ANARCHY.zip` under tag `v0.1.335.0`. Earlier assets remain immutable.
-Physical FFXIV acceptance remains separate from software and production download
-verification. Backend asset endpoints are deployed separately from this ZIP.
+Venue portal: https://aportal.grenny.lol
+Install/update feed: https://anarchgith.grenny.lol/repo.json

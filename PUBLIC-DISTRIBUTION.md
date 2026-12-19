@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`54ec1ad38dbac811dcccd3778bfef381cf55343bea94ccd05b608e8a916eabb5`.
+`f150355a8675be2d32adcbb5208f9ce1ba527da393acec3057167645332e5f86`.
 
-The native client is version `0.1.335.0`, listed under author **ANARCHY**.
+The native client is version `0.1.336.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 This release extends automatic cabinet preparation to approved PsyDoom and
@@ -12,7 +12,7 @@ fixed identities, bounded transfer/extraction, progress, cancellation and atomic
 activation. Concurrent preparations share the installation-map lock. Persistent
 game caches, character saves, rebindings and other game mappings remain intact.
 Arcade helpers reuse the loaded launcher runtime without global environment edits.
-Original gameplay, controls, art and the ANARCHY theme are unchanged.
+Original gameplay, controls and art are retained inside the native ANARCHY tablet.
 
 The hosted configuration selects `https://aportal.grenny.lol` for the API/portal
 and `https://anarchgith.grenny.lol/repo.json` for the install/update feed.
@@ -34,3 +34,7 @@ a public source offer; original proprietary status and component terms remain.
 Profiles, saves, imported music, backend state and credentials are excluded.
 Package/feed/DLL metadata and hashes are verified together. Physical in-game
 acceptance remains a separate check from isolated software proofs.
+
+This update adds the reviewed native tablet, Home navigation, position-only lock
+and Do Not Disturb. It does not replace game simulation, audio, network services
+or original asset workers. All embedded resource bytes are unchanged.
