@@ -1,21 +1,15 @@
-ANARCHY **0.1.337.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.338.0** · Windows x64 · Dalamud API 15
 
-One persistent native tablet now contains Home, Venue, Games, Music, Cinema,
-Lights and Settings, with shared navigation and Back. Pages retain the same
-outer size and position rather than opening separate overlapping tablets.
+The Games library now uses full-width title-and-description cards in the
+ANARCHY theme, with up to four columns. It reduces the column count for
+narrower space or larger text and keeps long descriptions available by tooltip.
 
-Home returns to the profile landing. Switching pages releases captured input
-while retaining running games, multiplayer rooms, Cinema drafts and music.
-Explicit Exit, Leave, Stop and original feature controls remain available.
+This is a Games-library layout update. Existing game routes, venue and role
+checks, controls, music, sessions and the persistent tablet are retained. There
+is no backend or player-data migration.
 
-The smoked-black/jade ANARCHY theme, saved position lock and Do Not Disturb are
-retained. Native game canvases fit with their original art and aspect. The Deck
-retains YouTube paste/import, queue, sets, crossfader, radio and cache controls.
-Automatic arcade setup, character saves, original bindings and Shift+F1 mouse
-release remain available. No backend/player data migration is required.
-
-Compiled-client, linked native renderer, navigation, lifecycle and resource
-checks passed. Physical FFXIV acceptance remains separate from those checks.
+The frozen client build and strict compiled method, API and embedded-resource
+comparison passed. Physical FFXIV acceptance remains a separate check.
 
 Venue portal: https://aportal.grenny.lol
 Install/update feed: https://anarchgith.grenny.lol/repo.json

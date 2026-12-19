@@ -1,13 +1,13 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`3127a9ac4aa19d00abe9e8a572ddd1c06ae8b18834773ada4ba3427edb477e34`.
+`ca4df951386e502812c2d368c11a7cccf84d578e21a80b0f2c26b12918d9f13b`.
 
-The native client is version `0.1.337.0`, listed under author **ANARCHY**.
+The native client is version `0.1.338.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
-This release extends automatic cabinet preparation to approved PsyDoom and
-Liminascent originals, retaining the established NEON worker. Downloads have
+Automatic cabinet preparation for approved PsyDoom and Liminascent originals
+and the established NEON worker remains available. Downloads have
 fixed identities, bounded transfer/extraction, progress, cancellation and atomic
 activation. Concurrent preparations share the installation-map lock. Persistent
 game caches, character saves, rebindings and other game mappings remain intact.
@@ -42,3 +42,7 @@ or original asset workers. All embedded resource bytes are unchanged.
 This update adds the reviewed native tablet, Home navigation, position-only lock
 and Do Not Disturb. It does not replace game simulation, audio, network services
 or original asset workers. All embedded resource bytes are unchanged.
+
+This update changes only the Games library card-grid layout and its generated
+UI closures. Original game rules, art, controls, music, sessions and asset workers
+are retained. All embedded resource bytes are unchanged.
