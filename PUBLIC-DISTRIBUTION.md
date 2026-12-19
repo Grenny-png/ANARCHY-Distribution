@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`2c0fdfe740050348fab58d07df64b792f3c6124b2e2992c59ab8679be0e8239b`.
+`8b70777cb829e5896a9b77a7c3b33661613343b0d55fd39766e03fc29697df63`.
 
-The native client is version `0.1.342.0`, listed under author **ANARCHY**.
+The native client is version `0.1.343.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -40,8 +40,9 @@ acceptance remains a separate check from isolated software proofs.
 
 The Slot Bank retains its shared ANARCHY logo watermark.
 
-This release adds permission-gated synchronized room lighting, server-timed
-fades, presets, chandelier RGB/intensity/effects and supported projection cues.
-A saved local follow option and explicit room/division binding protect local
-control. Existing stage rigs, gameplay, audio, theme and all embedded resource
-bytes are retained. Native and headless acceptance scopes are stated separately.
+Synchronized Room Lighting, server-timed fades, presets and protected room
+binding remain available.
+
+This release improves indoor ceiling-data acquisition and adds precise readiness
+diagnostics. Existing game, audio, stage, API, theme and embedded resource bytes
+are retained. Live color/projection acceptance remains pending a physical retest.

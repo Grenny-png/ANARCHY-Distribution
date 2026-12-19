@@ -1,14 +1,13 @@
-ANARCHY **0.1.342.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.343.0** · Windows x64 · Dalamud API 15
 
-Room Lighting adds synchronized room brightness and chandelier color, intensity,
-projection cues, gentle effects, fades and presets. Staff writes use existing
-lighting permissions, revision checks and explicit room/division binding.
-Players can opt out locally; disabling or leaving restores captured originals
-when the client still owns the native values. Stage rigs remain independent.
+This update improves indoor ceiling-data acquisition and adds precise readiness
+diagnostics, so a failed scan explains which native boundary rejected it.
+Existing Room Lighting controls, room binding, fades and original-value
+restoration are retained, alongside stage rigs, games, music and tablet controls.
 
-Existing games, music, audio queues, controls and native ANARCHY tablet styling
-are retained. The frozen build, scoped compiled comparison and isolated lighting
-proofs passed. Physical FFXIV acceptance remains a separate check.
+The frozen build, strict compiled preservation and source-linked native
+regression fixtures passed. Live color and projection acceptance remain pending
+a separate physical FFXIV retest.
 
 Venue portal: https://aportal.grenny.lol
 Install/update feed: https://anarchgith.grenny.lol/repo.json
