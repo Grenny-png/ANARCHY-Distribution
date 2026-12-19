@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`1c9eb655f4236c2e6887ff0fad68f2ddf0ece2b31ad176f93e03b23f9631d273`.
+`10ddd8a87cf2d6864e0da0549f5651c08d0690e71f1b30c8dd41df9b1671734f`.
 
-The native client is version `0.1.339.0`, listed under author **ANARCHY**.
+The native client is version `0.1.340.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -36,7 +36,8 @@ Package/feed/DLL metadata and hashes are verified together. Physical in-game
 acceptance remains a separate check from isolated software proofs.
 
 
-This release unifies menu cards, feature icons and the green ANARCHY surfaces.
-Home provides quick apps, with owner/staff controls under Venue. Feature actions,
-role checks, game rules, artwork, controls, music and sessions are retained.
+
+This release refines tablet presentation to match the approved preview: compact
+stacked navigation, clearer headings, jade gradients and menu-card typography.
+Original feature controls, routes, gameplay, audio and input behavior remain.
 The strict compiled comparison preserves all embedded resource bytes.
