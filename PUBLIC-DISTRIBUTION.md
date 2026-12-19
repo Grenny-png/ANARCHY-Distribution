@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`2cb20ede25836c9145c7d613471b147bd754d16d8459ff0e8df2f00154a5f049`.
+`445f0cf75485b88a413346aa0e535a6335315f3b635ba5695e2a146d14323fd5`.
 
-The native client is version `0.1.344.0`, listed under author **ANARCHY**.
+The native client is version `0.1.345.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -12,7 +12,7 @@ fixed identities, bounded transfer/extraction, progress, cancellation and atomic
 activation. Concurrent preparations share the installation-map lock. Persistent
 game caches, character saves, rebindings and other game mappings remain intact.
 Arcade helpers reuse the loaded launcher runtime without global environment edits.
-Original gameplay, controls and art are retained inside the native ANARCHY tablet.
+Original gameplay, controls and art are retained in independent native ANARCHY game windows.
 
 The hosted configuration selects `https://aportal.grenny.lol` for the API/portal
 and `https://anarchgith.grenny.lol/repo.json` for the install/update feed.
@@ -49,3 +49,6 @@ This release improves loaded dynamic-house ceiling capture and successful
 custom Apply acknowledgement. Existing game, audio, stage, API, theme and all
 embedded resource bytes are retained. Live color/projection acceptance remains
 pending a physical retest.
+
+Games now open in independent resizable ANARCHY windows, while the tablet keeps venue tools and game launchers. Pool receives gunmetal rails, jade felt and an ANARCHY watermark. Blackjack receives the HOUSE / 21 table, ANARCHY card backs and coordinated player/dealer views. Existing gameplay, controls, sessions, music and managed arcade assets remain available.
+Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance remains a separate check.

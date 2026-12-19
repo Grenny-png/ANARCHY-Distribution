@@ -3,7 +3,7 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.344.0",
+    "AssemblyVersion": "0.1.345.0",
     "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Improves ceiling capture for loaded houses with dynamic layouts and acknowledges successful custom Apply updates without discarding newer edits. Existing room controls, synchronized fades, games, music, stage lighting and tablet behavior are retained.",
+    "Changelog": "Games now open in independent resizable ANARCHY windows, while the tablet keeps venue tools and game launchers. Pool receives gunmetal rails, jade felt and an ANARCHY watermark. Blackjack receives the HOUSE / 21 table, ANARCHY card backs and coordinated player/dealer views. Existing gameplay, controls, sessions, music and managed arcade assets remain available.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/ANARCHY.zip",
-    "LastUpdate": 1797689031,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
+    "LastUpdate": 1797701629,
     "AcceptsFeedback": false
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.344.0",
+  "version": "0.1.345.0",
   "dalamudApiLevel": 15,
   "internalName": "ANARCHY",
   "platform": "Windows x64",
@@ -9,31 +9,31 @@
   "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
   "backendUrl": "https://aportal.grenny.lol",
-  "releaseTag": "v0.1.344.0",
+  "releaseTag": "v0.1.345.0",
   "assets": [
     {
       "name": "ANARCHY.zip",
-      "sha256": "41e94972fe0bdb192d02e09bbb0a2075b678fb47f5fb7609a1508ee5b5607e55",
-      "bytes": 343415194,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/ANARCHY.zip"
+      "sha256": "d987c47bc9638df3e086f46c5d20e755fd53fd177106d72036e6b2a532763616",
+      "bytes": 343416770,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "48b41c39a1841f95cd1aa491ea80e25f05bb7d5a73ee3e134f8d5cbe95a52cc6",
+      "sha256": "a19b651927b2cfc1ab4d1a213350170b1a88e4f2b177619315ff7e1f5af21d0f",
       "bytes": 271,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/SHA256SUMS.txt"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/SHA256SUMS.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
       "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/PsyDoom-native-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
       "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.344.0/UnityDoorstop-v4.6.0-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "componentSourceAccess": {
@@ -81,40 +81,26 @@
     "chandelierCaptureFix": true,
     "chandelierCaptureDiagnostics": true,
     "dynamicHouseCeilingCapture": true,
-    "successfulCustomApplyAcknowledgement": true
+    "successfulCustomApplyAcknowledgement": true,
+    "gamesInTablet": false,
+    "independentGameWindows": true,
+    "poolBreakRoom": true,
+    "blackjackHouse21PlayerAndDealer": true
   },
   "packageVerificationPending": false,
   "description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
   "punchline": "Games, music and venue tools for FFXIV.",
   "clientAssembly": {
-    "sha256": "2cb20ede25836c9145c7d613471b147bd754d16d8459ff0e8df2f00154a5f049",
-    "version": "0.1.344.0",
+    "sha256": "445f0cf75485b88a413346aa0e535a6335315f3b635ba5695e2a146d14323fd5",
+    "version": "0.1.345.0",
     "dalamudApiLevel": 15
   },
   "verification": {
     "embeddedResourceCount": 332,
     "allEmbeddedResourceBytesUnchanged": true,
+    "assemblyReferencesUnchanged": true,
+    "compiledMethodScopeReviewed": true,
     "packageFeedAndDllMetadataMatch": true,
-    "onlyRoomLightingCaptureAndWriteAcknowledgementChanged": true,
-    "legacyTransportMethodsUnchanged": true,
-    "blackSteelThemeUnchanged": true,
-    "exactAllowedMethods": [
-      "System.Int32 ANARCHY.Runtime.ChandelierContext::GetHashCode()",
-      "System.Boolean ANARCHY.Runtime.ChandelierContext::Equals(ANARCHY.Runtime.ChandelierContext)",
-      "System.Void ANARCHY.Runtime.NativeChandelierWorld::.ctor(Dalamud.Plugin.Services.IDataManager)",
-      "System.Boolean ANARCHY.Runtime.NativeChandelierWorld::TryContext(ANARCHY.Runtime.ChandelierContext&,FFXIVClientStructs.FFXIV.Client.LayoutEngine.LayoutManager*&,System.String&)",
-      "System.String ANARCHY.Runtime.NativeChandelierWorld::DescribeContext(FFXIVClientStructs.FFXIV.Client.LayoutEngine.LayoutWorld*,FFXIVClientStructs.FFXIV.Client.LayoutEngine.IndoorAreaLayoutData*)",
-      "System.Boolean ANARCHY.Runtime.NativeChandelierWorld::TryCapture(ANARCHY.Runtime.ChandelierSnapshot&)",
-      "ANARCHY.Runtime.ChandelierSnapshot ANARCHY.Runtime.NativeChandelierWorld::CaptureOwned(ANARCHY.Runtime.ChandelierContext,System.Collections.Generic.IReadOnlyList`1<System.IntPtr>,System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.UInt32>)",
-      "System.Void ANARCHY.Runtime.NativeChandelierWorld::Walk(FFXIVClientStructs.FFXIV.Client.LayoutEngine.Group.SharedGroupLayoutInstance*,FFXIVClientStructs.FFXIV.Client.LayoutEngine.Group.SharedGroupLayoutInstance*,ANARCHY.Runtime.ChandelierContext,ANARCHY.Runtime.ChandelierSnapshot,System.Collections.Generic.HashSet`1<System.IntPtr>,System.Int32)",
-      "System.Void ANARCHY.Runtime.RoomLightingConnection::SetVenue(System.String)",
-      "System.Boolean ANARCHY.Runtime.RoomLightingConnection::Write(System.Func`3<System.String,System.Threading.CancellationToken,System.Threading.Tasks.Task`1<ANARCHY.Shared.Lighting.RoomLightingResponse>>)",
-      "System.Threading.Tasks.Task ANARCHY.Runtime.RoomLightingConnection::WriteAsync(System.String,System.Int64,System.Int64,System.Threading.CancellationToken,System.Func`3<System.String,System.Threading.CancellationToken,System.Threading.Tasks.Task`1<ANARCHY.Shared.Lighting.RoomLightingResponse>>)",
-      "System.Void ANARCHY.Runtime.RoomLightingConnection::Dispose()",
-      "System.Void ANARCHY.Runtime.RoomLightingDraft::.ctor()",
-      "System.Void ANARCHY.Runtime.RoomLightingPanel::Draw(ANARCHY.Runtime.RoomLightingPanelModel,System.Single)",
-      "System.Void ANARCHY.Runtime.RoomLightingSession::DrawPanel(ANARCHY.Shared.VenueDto,a.Type_02000945,System.Single,System.Boolean)"
-    ],
     "changedPackageEntries": 5,
     "otherPackageEntriesUnchanged": 176,
     "physicalFFXIVAcceptance": false
