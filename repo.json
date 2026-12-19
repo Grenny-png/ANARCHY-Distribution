@@ -3,7 +3,7 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.338.0",
+    "AssemblyVersion": "0.1.339.0",
     "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Games now uses full-width title-and-description cards, with up to four columns and responsive spacing. Existing navigation, games, music, controls and sessions are retained.",
+    "Changelog": "Tablet menus now share green title-and-description cards with feature icons. Home offers quick apps, with owner and staff controls under Venue. Existing games, music and controls are retained.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.338.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.338.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.338.0/ANARCHY.zip",
-    "LastUpdate": 1797675906,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.339.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.339.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.339.0/ANARCHY.zip",
+    "LastUpdate": 1797678278,
     "AcceptsFeedback": false
   }
 ]

@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`ca4df951386e502812c2d368c11a7cccf84d578e21a80b0f2c26b12918d9f13b`.
+`1c9eb655f4236c2e6887ff0fad68f2ddf0ece2b31ad176f93e03b23f9631d273`.
 
-The native client is version `0.1.338.0`, listed under author **ANARCHY**.
+The native client is version `0.1.339.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -35,14 +35,8 @@ Profiles, saves, imported music, backend state and credentials are excluded.
 Package/feed/DLL metadata and hashes are verified together. Physical in-game
 acceptance remains a separate check from isolated software proofs.
 
-This update adds the reviewed native tablet, Home navigation, position-only lock
-and Do Not Disturb. It does not replace game simulation, audio, network services
-or original asset workers. All embedded resource bytes are unchanged.
 
-This update adds the reviewed native tablet, Home navigation, position-only lock
-and Do Not Disturb. It does not replace game simulation, audio, network services
-or original asset workers. All embedded resource bytes are unchanged.
-
-This update changes only the Games library card-grid layout and its generated
-UI closures. Original game rules, art, controls, music, sessions and asset workers
-are retained. All embedded resource bytes are unchanged.
+This release unifies menu cards, feature icons and the green ANARCHY surfaces.
+Home provides quick apps, with owner/staff controls under Venue. Feature actions,
+role checks, game rules, artwork, controls, music and sessions are retained.
+The strict compiled comparison preserves all embedded resource bytes.
