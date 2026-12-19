@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.334.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.335.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -29,18 +29,20 @@ instead. The client does not switch feed URLs automatically:
 https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json
 ```
 
-Opening the NEON cabinet prepares its four original games automatically from the
-ANARCHY server. There are no manual game ZIP, script or folder-selection steps.
-The verified cache and character saves remain outside versioned plugin folders.
-PsyDoom disc data and Liminascent remain separate game dependencies; browser
-titles stay author-hosted. No personal saves, music or credentials are packaged.
+The cabinet now prepares NEON, PsyDoom and Liminascent automatically from
+approved ANARCHY server packages. Vampire: No Survivors and Hollow Knight load
+their authors' browser builds directly inside the cabinet. Players press Play;
+there are no separate game ZIP, script or folder-selection steps. First-time
+preparation shows progress and verifies every original file; later launches
+reuse persistent caches. Character saves and existing game mappings are preserved.
 
-Version `0.1.334.0` adds managed NEON asset preparation with progress and safe
-cancellation. Author **ANARCHY**, Description/Punchline, original game rules,
-controls, artwork and the native theme are unchanged. Use `ANARCHY.zip` from
-`v0.1.334.0`; previous release assets are not overwritten. Backend asset delivery
-is deployed separately from this client release.
-
+Version `0.1.335.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
+isolated arcade helpers where its standard layout is present. Original controls,
+captured-mouse release, art, rules and the ANARCHY theme remain unchanged.
+Author **ANARCHY** and Description/Punchline retain their exact values.
+Use `ANARCHY.zip` from `v0.1.335.0`; earlier release assets are immutable.
+Game originals are delivered separately from the plugin ZIP. Profiles, saves,
+imported music and account credentials are not included.
 
 See [credits](CREDITS.md), [component source access](SOURCES.md), and
 [release hashes](release-manifest.json). Existing original-author and dependency

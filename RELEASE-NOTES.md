@@ -1,19 +1,30 @@
-ANARCHY **0.1.334.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.335.0** · Windows x64 · Dalamud API 15
 
-The normal NEON cabinet Play button now prepares its original games from ANARCHY's
-server automatically. Players do not need to find a game ZIP, run an installer or
-choose file paths. Setup shows progress in the existing ANARCHY window and cancels
-when the player closes, logs out or leaves the cabinet. Only a complete, verified
-installation becomes playable; interrupted or incorrect downloads remain inactive.
+PsyDoom and Liminascent now use the same automatic first-use setup as NEON.
+Players open the cabinet and press Play; no separate game ZIP, installer script
+or path selection is required. The approved packages are downloaded with progress,
+verified against pinned archive and original-file identities, and activated only
+when complete. Interrupted preparation can be retried safely.
 
-The game cache and character saves stay outside the versioned plugin folder,
-so later updates retain them. Existing game mappings and saves are preserved.
-Original controls, game artwork, rules and the ANARCHY theme remain unchanged.
-This change concerns NEON's four games; other cartridge data requirements remain.
+All managed game packages coordinate updates to the same installation map, so
+concurrent preparation preserves every game entry. The existing NEON worker is
+unchanged. Game caches persist across client updates, while character saves,
+rebindings and other installed games remain separate and preserved.
+
+Arcade helpers reuse XIVLauncher's existing .NET runtime on standard installations;
+the child process receives the runtime location without changing global settings.
+Vampire: No Survivors and Hollow Knight continue to load their original
+author-hosted browser builds. Original controls, mouse capture/Shift+F1 release,
+gameplay, artwork and the ANARCHY theme are unchanged.
+
+PsyDoom first use prepares about 414 MB; Liminascent about 167 MB; NEON about 32 MB.
+Subsequent native-game launches reuse the verified cache. The user confirmed
+distribution permission for the exact original packages, including GEC/Doom game
+data. Their component notices and original authorship remain intact.
 
 Venue API/portal: https://aportal.grenny.lol
 Player feed: https://anarchgith.grenny.lol/repo.json
 
-Use `ANARCHY.zip` under tag `v0.1.334.0`. Earlier release assets remain immutable.
-Metadata and DLL identity are verified together. Physical FFXIV acceptance is a
-separate check from isolated client/server and game-data verification.
+Use `ANARCHY.zip` under tag `v0.1.335.0`. Earlier assets remain immutable.
+Physical FFXIV acceptance remains separate from software and production download
+verification. Backend asset endpoints are deployed separately from this ZIP.

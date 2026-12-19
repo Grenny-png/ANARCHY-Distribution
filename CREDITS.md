@@ -16,7 +16,7 @@
 - **BodbDearg and contributors** created [PsyDoom](https://github.com/BodbDearg/PsyDoom).
   Its modified engine retains **GPL-3.0** and corresponding source. Original Doom
   is by **id Software**, the PlayStation conversion by **Williams**, and Master
-  Edition by the **GEC team**. Original game/disc data remains separate.
+  Edition by the **GEC team**. Approved original game/disc data prepares from ANARCHY's server and remains outside the plugin ZIP.
 - The NEON ARCADE package was supplied locally without an author name or game
   redistribution license. No author is invented. The original cabinet, games,
   artwork and Java runtime are not bundled in the plugin ZIP; approved originals
