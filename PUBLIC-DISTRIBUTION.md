@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`10ddd8a87cf2d6864e0da0549f5651c08d0690e71f1b30c8dd41df9b1671734f`.
+`d845a7a1b65dff778b7e5dd887c3ee0288fb6af2f2a77be0b885a78071022cdd`.
 
-The native client is version `0.1.340.0`, listed under author **ANARCHY**.
+The native client is version `0.1.341.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -37,7 +37,7 @@ acceptance remains a separate check from isolated software proofs.
 
 
 
-This release refines tablet presentation to match the approved preview: compact
-stacked navigation, clearer headings, jade gradients and menu-card typography.
-Original feature controls, routes, gameplay, audio and input behavior remain.
-The strict compiled comparison preserves all embedded resource bytes.
+
+This release replaces the Slot Bank's letter watermark with the unchanged
+shared ANARCHY logo geometry at low opacity. All other feature behavior and
+embedded resource bytes are retained.
