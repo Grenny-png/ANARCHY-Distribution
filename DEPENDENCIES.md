@@ -32,18 +32,21 @@ game dependencies are:
 
 | Cabinet entry | Required game content | Supplied here |
 | --- | --- | --- |
-| NEON INVASION, NEON RUSH, NEON PULSE, ABISSO | The original pinned `NeonArcade-Windows.zip`, including its original Java runtime | ANARCHY's adapter and identity manifest only |
+| NEON INVASION, NEON RUSH, NEON PULSE, ABISSO | Automatically prepared pinned original cabinet and Java runtime from ANARCHY's server | Automatic setup, adapter and identity manifest |
 | PsyDoom | Separately installed GEC PlayStation Doom Master Edition Beta 4 disc files | Modified PsyDoom engine, adapter and corresponding engine source |
 | Vampire: No Survivors | Internet access to [Reaktori/Rage's original browser build](https://reaktori.itch.io/vampire-no-survivors) | Browser adapter; no game assets |
 | Liminascent | [Teagher Studio's original Liminascent V1.1 Windows download](https://teagher.itch.io/liminascent) | Adapter/bootstrap/loader; no original Unity game |
 | Hollow Knight Beta [Gameboy Demake] | Internet access to [Elvies' original browser build](https://elvies.itch.io/hollowknightdemake) | Browser adapter; no ROM or game assets |
 
-The installed runtime folders contain `Install-NeonArcadeAssets.ps1`,
-`Install-PsyDoomAssets.ps1` and `Install-LiminascentAssets.ps1`. These verify the
-specific supported original files and register them in the private Arcade data
-directory. Read each installer and supply your own local assets; do not place
-game archives or saves in the plugin's update folder. Each entry retains its
-original controls. Click-to-capture mouse games release with **Shift+F1**.
+For NEON, press Play in the cabinet. ANARCHY fetches the approved pinned archive,
+checks the archive and all original file hashes, then opens the original cabinet.
+Progress uses the existing window; closing cancels setup before game launch.
+The private Arcade cache survives plugin updates and remains separate from saves.
+The legacy operator installer remains available for controlled offline setup.
+
+PsyDoom and Liminascent retain their separate supported game-data requirements.
+Each entry keeps its original controls. Click-to-capture games release their
+mouse with **Shift+F1**.
 These original cabinet games are single-player. BLACKOUT and the native table
 games use ANARCHY's separate multiplayer backend.
 

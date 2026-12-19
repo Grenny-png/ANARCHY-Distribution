@@ -1,16 +1,18 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`15fbae804f79b12c117032f955f875a4932dcb8a272f667864ba7dc942cf6a8f`.
+`84d4056318c008facbfb059ce98f7abc4add8f3f2b76ad9217629be511458b4b`.
 
-The native client is version `0.1.333.0`, listed under author **ANARCHY**.
+The native client is version `0.1.334.0`, listed under author **ANARCHY**.
 Its Description and Punchline retain the exact values from the previous release.
 
-This client release updates live-audio ICE discovery and refreshes non-trickle
-SDP after candidate gathering for the sender and listener. It also bounds session
-cleanup and rejects unsafe session URL origins/automatic redirects. Game rules,
-artwork, input controls, layout and the ANARCHY theme are unchanged. Backend and
-relay fixes are separate deployments, not changes certified by this client ZIP.
+This client release adds automatic server-delivered NEON cabinet preparation,
+with bounded downloads, pinned archive/file verification, atomic installation,
+progress and cancellation. The persistent cache survives plugin updates without
+replacing character saves or other installed games. Original game controls,
+artwork, rules, layout and the ANARCHY theme are unchanged. Live-audio transport
+fixes from the previous release are retained unchanged. Backend asset routes are
+deployed separately from the plugin ZIP.
 
 The hosted configuration continues to select `https://aportal.grenny.lol` for the
 API/portal and `https://anarchgith.grenny.lol/repo.json` for the install/update feed.
@@ -26,8 +28,9 @@ Cinema source/build locations remain in its notices and public `SOURCES.md`.
 The private application source is not a public source offer. Original
 proprietary status and dependency terms remain; no blanket license is assigned.
 
-Original NEON game/JRE files, the Liminascent game and PsyDoom disc data must be
-installed separately. Browser games stay author-hosted. No profiles, saves,
+Original NEON game/JRE files prepare from the server when opening the cabinet.
+The Liminascent game and PsyDoom disc data remain separate local requirements.
+Browser games stay author-hosted. No profiles, saves,
 imported music, backend state or account credentials are packaged.
 
 Final package hashes and verification status belong to the prepared release

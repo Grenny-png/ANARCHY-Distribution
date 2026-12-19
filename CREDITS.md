@@ -19,7 +19,8 @@
   Edition by the **GEC team**. Original game/disc data remains separate.
 - The NEON ARCADE package was supplied locally without an author name or game
   redistribution license. No author is invented. The original cabinet, games,
-  artwork and Java runtime are not included; see `arcade-licenses/neon-arcade/`.
+  artwork and Java runtime are not bundled in the plugin ZIP; approved originals
+  prepare from the server separately. See `arcade-licenses/neon-arcade/`.
 - **Reaktori / Rage** created [Vampire: No Survivors](https://reaktori.itch.io/vampire-no-survivors).
   Its original browser build remains hosted by its author.
 - **Teagher Studio**, **Thomas Lebrun (Raivk)**, **Anatole Chaumont (CharlieTU)**

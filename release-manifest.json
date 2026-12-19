@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.333.0",
+  "version": "0.1.334.0",
   "dalamudApiLevel": 15,
   "internalName": "ANARCHY",
   "platform": "Windows x64",
@@ -9,31 +9,31 @@
   "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
   "backendUrl": "https://aportal.grenny.lol",
-  "releaseTag": "v0.1.333.0",
+  "releaseTag": "v0.1.334.0",
   "assets": [
     {
       "name": "ANARCHY.zip",
-      "sha256": "b16f3bb9411a6fded5b54df2791ac04aada23584d13bce224a6e31c75578528a",
-      "bytes": 343323657,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.333.0/ANARCHY.zip"
+      "sha256": "bc1ac4769f203657c9b7bb1d4689bca32b2217f4d99ac92ca1206fd4f6598237",
+      "bytes": 343334215,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.334.0/ANARCHY.zip"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "f9ed21ce213bc96799f374e2e7a68909784819ea744e5e89928c8878e56b5854",
+      "sha256": "be8b6d0690d46c996f1d8e9cc408ea5f0d0177f12617d6b883f33c7ce9e66e3f",
       "bytes": 271,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.333.0/SHA256SUMS.txt"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.334.0/SHA256SUMS.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
       "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.333.0/PsyDoom-native-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.334.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
       "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.333.0/UnityDoorstop-v4.6.0-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.334.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "componentSourceAccess": {
@@ -48,29 +48,28 @@
   "author": "ANARCHY",
   "artifactStatus": "verified-client-package",
   "releaseChanges": {
-    "liveAudioIceDiscovery": true,
-    "freshNonTrickleSessionDescriptionForSenderAndReceivers": true,
-    "boundedSessionCleanupAndRedirectHandling": true,
+    "automaticNeonAssetPreparation": true,
+    "persistentVerifiedGameCache": true,
+    "noManualZipOrScriptForNeonPlayers": true,
     "gamesControlsAndThemeUnchanged": true,
-    "backendFixesDeployedSeparately": true,
+    "backendAssetDeliveryDeployedSeparately": true,
     "previousReleaseAssetsRetained": true
   },
   "packageVerificationPending": false,
   "description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
   "punchline": "Games, music and venue tools for FFXIV.",
   "clientAssembly": {
-    "sha256": "15fbae804f79b12c117032f955f875a4932dcb8a272f667864ba7dc942cf6a8f",
-    "version": "0.1.333.0",
+    "sha256": "84d4056318c008facbfb059ce98f7abc4add8f3f2b76ad9217629be511458b4b",
+    "version": "0.1.334.0",
     "dalamudApiLevel": 15
   },
   "verification": {
     "embeddedResourceCount": 332,
     "packageFeedAndDllMetadataMatch": true,
     "allEmbeddedResourceBytesUnchanged": true,
-    "actualNativeAudioPublisherAndTwoReceiversOverInternet": true,
     "otherPackageEntriesUnchanged": 176,
     "changedPackageEntries": 5,
-    "onlyNativeWhipAndWhepTransportClassesChanged": true,
+    "onlyArcadeAssetPreparationClassesChanged": true,
     "physicalFFXIVAcceptance": false
   }
 }

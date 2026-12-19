@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.333.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.334.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -29,17 +29,18 @@ instead. The client does not switch feed URLs automatically:
 https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json
 ```
 
-The four original NEON games, PsyDoom disc data and Liminascent's original Unity
-game require separate local assets. The two browser games stay author-hosted.
-Game downloads, ROMs, imported music, personal profiles and saves are not supplied
-by this release. Keep your configuration and saves when updating.
+Opening the NEON cabinet prepares its four original games automatically from the
+ANARCHY server. There are no manual game ZIP, script or folder-selection steps.
+The verified cache and character saves remain outside versioned plugin folders.
+PsyDoom disc data and Liminascent remain separate game dependencies; browser
+titles stay author-hosted. No personal saves, music or credentials are packaged.
 
-Version `0.1.333.0` improves live-audio connection setup on public networks,
-session cleanup and redirect handling. Author **ANARCHY**, the description and
-punchline, game rules, controls, artwork and the native theme are unchanged.
-Use `ANARCHY.zip` from `v0.1.333.0`; previous release assets are not overwritten.
-Keep your configuration and saves when updating. Backend and relay fixes are
-separate deployments from this client release.
+Version `0.1.334.0` adds managed NEON asset preparation with progress and safe
+cancellation. Author **ANARCHY**, Description/Punchline, original game rules,
+controls, artwork and the native theme are unchanged. Use `ANARCHY.zip` from
+`v0.1.334.0`; previous release assets are not overwritten. Backend asset delivery
+is deployed separately from this client release.
+
 
 See [credits](CREDITS.md), [component source access](SOURCES.md), and
 [release hashes](release-manifest.json). Existing original-author and dependency
