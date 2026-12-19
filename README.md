@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.336.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.337.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -36,11 +36,11 @@ there are no separate game ZIP, script or folder-selection steps. First-time
 preparation shows progress and verifies every original file; later launches
 reuse persistent caches. Character saves and existing game mappings are preserved.
 
-Version `0.1.336.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
+Version `0.1.337.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.336.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.337.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -59,7 +59,9 @@ GitHub release redirects.
 
 ## Native tablet
 
-The ANARCHY tablet uses native plugin pages inside smoked-black and jade chrome.
-The bottom Home button returns to the profile; the top rocker locks position;
-the side rocker enables Do Not Disturb. Existing games, music, cinema, lighting
-and venue tools remain available with their original controls.
+One persistent native tablet contains Home, Venue, Games, Music, Cinema, Lights
+and Settings with shared navigation and Back. Pages keep the same size and
+position. Home returns to the profile; the top rocker locks position and the
+side rocker enables Do Not Disturb. Page changes preserve music, sessions,
+game state and Cinema drafts, while releasing captured input. Original feature
+controls and explicit Exit, Leave and Stop actions remain available.

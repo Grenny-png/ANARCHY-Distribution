@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`f150355a8675be2d32adcbb5208f9ce1ba527da393acec3057167645332e5f86`.
+`3127a9ac4aa19d00abe9e8a572ddd1c06ae8b18834773ada4ba3427edb477e34`.
 
-The native client is version `0.1.336.0`, listed under author **ANARCHY**.
+The native client is version `0.1.337.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 This release extends automatic cabinet preparation to approved PsyDoom and
@@ -34,6 +34,10 @@ a public source offer; original proprietary status and component terms remain.
 Profiles, saves, imported music, backend state and credentials are excluded.
 Package/feed/DLL metadata and hashes are verified together. Physical in-game
 acceptance remains a separate check from isolated software proofs.
+
+This update adds the reviewed native tablet, Home navigation, position-only lock
+and Do Not Disturb. It does not replace game simulation, audio, network services
+or original asset workers. All embedded resource bytes are unchanged.
 
 This update adds the reviewed native tablet, Home navigation, position-only lock
 and Do Not Disturb. It does not replace game simulation, audio, network services
