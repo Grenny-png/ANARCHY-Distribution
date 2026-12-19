@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.341.0",
+  "version": "0.1.342.0",
   "dalamudApiLevel": 15,
   "internalName": "ANARCHY",
   "platform": "Windows x64",
@@ -9,31 +9,31 @@
   "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
   "backendUrl": "https://aportal.grenny.lol",
-  "releaseTag": "v0.1.341.0",
+  "releaseTag": "v0.1.342.0",
   "assets": [
     {
       "name": "ANARCHY.zip",
-      "sha256": "25b0ac1ebfc63b7ecf84902b69db34e483d61122c5dfc6815afe82112999e12d",
-      "bytes": 343376338,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.341.0/ANARCHY.zip"
+      "sha256": "d15665784e30086eef23dc06856a159555a0ebe97a38a8db196da0b69aa11a6b",
+      "bytes": 343407948,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.342.0/ANARCHY.zip"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "aab48613d33d8866749d87b69bfb45978732c3e61cb456d6242b5bc87dd61119",
+      "sha256": "d4539df657093d24212bd467861daf569c16a6c832d5988c50e7f18d4e703214",
       "bytes": 271,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.341.0/SHA256SUMS.txt"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.342.0/SHA256SUMS.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
       "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.341.0/PsyDoom-native-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.342.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
       "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.341.0/UnityDoorstop-v4.6.0-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.342.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "componentSourceAccess": {
@@ -73,23 +73,42 @@
     "jadeGradients": true,
     "refinedCardTypography": true,
     "slotBankUsesAnarchyLogo": true,
-    "sharedLogoWatermark": true
+    "sharedLogoWatermark": true,
+    "synchronizedRoomLighting": true,
+    "roomLightingFadesAndPresets": true,
+    "chandelierColorIntensityEffectsAndProjection": true,
+    "roomBindingAndLocalFollow": true
   },
   "packageVerificationPending": false,
   "description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
   "punchline": "Games, music and venue tools for FFXIV.",
   "clientAssembly": {
-    "sha256": "d845a7a1b65dff778b7e5dd887c3ee0288fb6af2f2a77be0b885a78071022cdd",
-    "version": "0.1.341.0",
+    "sha256": "2c0fdfe740050348fab58d07df64b792f3c6124b2e2992c59ab8679be0e8239b",
+    "version": "0.1.342.0",
     "dalamudApiLevel": 15
   },
   "verification": {
     "embeddedResourceCount": 332,
     "allEmbeddedResourceBytesUnchanged": true,
     "packageFeedAndDllMetadataMatch": true,
-    "onlyPassLogoWatermarkAndReachableHelpersChanged": true,
+    "onlyRoomLightingAndApprovedIntegrationChanged": true,
+    "legacyTransportMethodsUnchanged": true,
+    "blackSteelThemeUnchanged": true,
     "exactAllowedMethods": [
-      "A.CompanionPassLayout/Metrics A.CompanionPassLayout::Draw(Dalamud.Bindings.ImGui.ImDrawListPtr,System.Numerics.Vector2,System.Single,System.Single,System.String,System.String,System.String,System.String,System.Collections.Generic.IReadOnlyList`1<A.CompanionPassLayout/Tag>,System.String,System.String,System.Collections.Generic.IReadOnlyList`1<System.String>,System.Numerics.Vector4,System.Numerics.Vector4,System.Action`2<System.Numerics.Vector2,System.Numerics.Vector2>,System.Numerics.Vector2)"
+      "System.Void A.Type_02000022::.ctor(Dalamud.Plugin.IDalamudPluginInterface)",
+      "System.Void A.Type_02000022::Dispose()",
+      "System.Void A.Type_0200022D::Method_06000DDE(A.Type_0200019A/Type_0200019B)",
+      "System.Void A.Type_0200022D::Method_06000DDF()",
+      "System.Void A.Type_0200022D::.cctor()",
+      "System.Void A.Type_0200028F::Method_06001048(ANARCHY.Shared.VenueDto,System.Numerics.Vector4)",
+      "System.Void ANARCHY.Configuration::.ctor()",
+      "System.Boolean ANARCHY.Shared.LightingDto::PrintMembers(System.Text.StringBuilder)",
+      "System.Int32 ANARCHY.Shared.LightingDto::GetHashCode()",
+      "System.Boolean ANARCHY.Shared.LightingDto::Equals(ANARCHY.Shared.LightingDto)",
+      "System.Void ANARCHY.Shared.LightingDto::.ctor(ANARCHY.Shared.LightingDto)",
+      "System.Boolean b.Type_02000AFB::Method_06006352(ANARCHY.Shared.Lighting.StageFixtures,System.IntPtr)",
+      "System.Void b.Type_02000AFB::Method_06006365(b.Type_02000AFB/Type_02000AFC,System.Numerics.Vector4)",
+      "System.Void b.Type_02000AFB::Method_0600636A(b.Type_02000AFB/Type_02000AFC)"
     ],
     "changedPackageEntries": 5,
     "otherPackageEntriesUnchanged": 176,

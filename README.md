@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.341.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.342.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -36,11 +36,11 @@ there are no separate game ZIP, script or folder-selection steps. First-time
 preparation shows progress and verifies every original file; later launches
 reuse persistent caches. Character saves and existing game mappings are preserved.
 
-Version `0.1.341.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
+Version `0.1.342.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.341.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.342.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -92,3 +92,11 @@ persistent tablet's stable outer geometry are retained.
 The Slot Bank watermark uses ANARCHY's shared geometric logo with low opacity,
 replacing the letter placeholder. The existing tablet, controls, balances and
 feature behavior are retained.
+
+## Room Lighting
+
+Authorized venue staff can synchronize room brightness, chandelier colors and
+intensity, slow effects, projection cues, fades and presets. The local follow
+setting, exact room binding and original-value restoration keep the new room
+controls independent of stage rigs and background music. The native ANARCHY
+tablet, current games, controls, artwork and existing features are retained.
