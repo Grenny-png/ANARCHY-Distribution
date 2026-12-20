@@ -3,7 +3,7 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.346.0",
+    "AssemblyVersion": "0.1.347.0",
     "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Repairs native Bingo and Roulette compatibility, shared table-dressing texture lookup, Stagehand pool dressing and arcade startup recovery. Restores six clearly numbered Blackjack seats, completes jade Darts and Hold'em windows, fits standalone games to the screen, and keeps Lava host controls fully visible. Existing gameplay, bank records and arcade assets are retained.",
+    "Changelog": "Updates the floating player target card to ANARCHY's jade and black theme, with readable mint text, emerald action surfaces and the original ANARCHY logo fallback. Retains targeting, roles, payment and trade controls, confirmation steps, placement and minimize behavior, plus all previous game repairs.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
-    "LastUpdate": 1797736383,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.347.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.347.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.347.0/ANARCHY.zip",
+    "LastUpdate": 1797747910,
     "AcceptsFeedback": false
   }
 ]

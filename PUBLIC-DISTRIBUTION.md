@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`0dfdb90272a57d9e84527251ff7e6290787ab1a347510782ee6754e9cdd316d6`.
+`eb032d38f244356a127d4e8123d3df599b255215f326bfa69f72b6ec77fcf63c`.
 
-The native client is version `0.1.346.0`, listed under author **ANARCHY**.
+The native client is version `0.1.347.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -55,3 +55,6 @@ Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance 
 
 Repairs native Bingo and Roulette compatibility, shared table-dressing texture lookup, Stagehand pool dressing and arcade startup recovery. Restores six clearly numbered Blackjack seats, completes jade Darts and Hold'em windows, fits standalone games to the screen, and keeps Lava host controls fully visible. Existing gameplay, bank records and arcade assets are retained.
 Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance remains a separate check.
+
+Updates the floating player target card to ANARCHY's jade and black theme, with readable mint text, emerald action surfaces and the original ANARCHY logo fallback. Retains targeting, roles, payment and trade controls, confirmation steps, placement and minimize behavior, plus all previous game repairs.
+Focused target-card native checks and compiled preservation passed. Physical FFXIV acceptance remains separate.
