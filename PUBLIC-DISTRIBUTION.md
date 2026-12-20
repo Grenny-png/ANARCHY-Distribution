@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`eb032d38f244356a127d4e8123d3df599b255215f326bfa69f72b6ec77fcf63c`.
+`658d8d75e590e9e394407bf795baa5f01aff43539edbb9a81b8938d9ee5373cd`.
 
-The native client is version `0.1.347.0`, listed under author **ANARCHY**.
+The native client is version `0.1.348.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -58,3 +58,6 @@ Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance 
 
 Updates the floating player target card to ANARCHY's jade and black theme, with readable mint text, emerald action surfaces and the original ANARCHY logo fallback. Retains targeting, roles, payment and trade controls, confirmation steps, placement and minimize behavior, plus all previous game repairs.
 Focused target-card native checks and compiled preservation passed. Physical FFXIV acceptance remains separate.
+
+Fixes Books credential refresh for the same venue and character. Saves unsent observations in a persistent, credential-free local outbox before sending; reloads retain original IDs and frozen report contents, with server duplicate protection and acknowledgement-based cleanup. Preserves the ANARCHY theme, all gameplay and existing controls.
+Focused Books credential, storage, actual collector and fresh-process backend recovery tests passed with compiled preservation. Physical multiplayer and audio acceptance remain separate.
