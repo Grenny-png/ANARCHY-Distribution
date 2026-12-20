@@ -3,7 +3,7 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.345.0",
+    "AssemblyVersion": "0.1.346.0",
     "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Games now open in independent resizable ANARCHY windows, while the tablet keeps venue tools and game launchers. Pool receives gunmetal rails, jade felt and an ANARCHY watermark. Blackjack receives the HOUSE / 21 table, ANARCHY card backs and coordinated player/dealer views. Existing gameplay, controls, sessions, music and managed arcade assets remain available.",
+    "Changelog": "Repairs native Bingo and Roulette compatibility, shared table-dressing texture lookup, Stagehand pool dressing and arcade startup recovery. Restores six clearly numbered Blackjack seats, completes jade Darts and Hold'em windows, fits standalone games to the screen, and keeps Lava host controls fully visible. Existing gameplay, bank records and arcade assets are retained.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.345.0/ANARCHY.zip",
-    "LastUpdate": 1797701629,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.346.0/ANARCHY.zip",
+    "LastUpdate": 1797736383,
     "AcceptsFeedback": false
   }
 ]

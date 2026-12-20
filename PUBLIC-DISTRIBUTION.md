@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`445f0cf75485b88a413346aa0e535a6335315f3b635ba5695e2a146d14323fd5`.
+`0dfdb90272a57d9e84527251ff7e6290787ab1a347510782ee6754e9cdd316d6`.
 
-The native client is version `0.1.345.0`, listed under author **ANARCHY**.
+The native client is version `0.1.346.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -51,4 +51,7 @@ embedded resource bytes are retained. Live color/projection acceptance remains
 pending a physical retest.
 
 Games now open in independent resizable ANARCHY windows, while the tablet keeps venue tools and game launchers. Pool receives gunmetal rails, jade felt and an ANARCHY watermark. Blackjack receives the HOUSE / 21 table, ANARCHY card backs and coordinated player/dealer views. Existing gameplay, controls, sessions, music and managed arcade assets remain available.
+Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance remains a separate check.
+
+Repairs native Bingo and Roulette compatibility, shared table-dressing texture lookup, Stagehand pool dressing and arcade startup recovery. Restores six clearly numbered Blackjack seats, completes jade Darts and Hold'em windows, fits standalone games to the screen, and keeps Lava host controls fully visible. Existing gameplay, bank records and arcade assets are retained.
 Native renderer and lifecycle fixtures passed. Physical FFXIV visual acceptance remains a separate check.

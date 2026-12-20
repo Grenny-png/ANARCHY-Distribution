@@ -1,6 +1,6 @@
-ANARCHY **0.1.345.0** · Windows x64 · Dalamud API 15
+ANARCHY **0.1.346.0** · Windows x64 · Dalamud API 15
 
-Games now open in independent resizable ANARCHY windows, while the tablet keeps venue tools and game launchers. Pool receives gunmetal rails, jade felt and an ANARCHY watermark. Blackjack receives the HOUSE / 21 table, ANARCHY card backs and coordinated player/dealer views. Existing gameplay, controls, sessions, music and managed arcade assets remain available.
+Repairs native Bingo and Roulette compatibility, shared table-dressing texture lookup, Stagehand pool dressing and arcade startup recovery. Restores six clearly numbered Blackjack seats, completes jade Darts and Hold'em windows, fits standalone games to the screen, and keeps Lava host controls fully visible. Existing gameplay, bank records and arcade assets are retained.
 
 Existing room lighting recovery is retained. Native build, renderer, input/lifecycle and compiled preservation checks passed; physical FFXIV visual acceptance remains pending.
 
