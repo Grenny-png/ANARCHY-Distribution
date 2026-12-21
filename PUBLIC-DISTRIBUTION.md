@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`658d8d75e590e9e394407bf795baa5f01aff43539edbb9a81b8938d9ee5373cd`.
+`f221f1c136a07d758dd87cabf70df81ce2bff01eedc4ad5cf9ac16994d5e98b4`.
 
-The native client is version `0.1.348.0`, listed under author **ANARCHY**.
+The native client is version `0.1.349.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -61,3 +61,6 @@ Focused target-card native checks and compiled preservation passed. Physical FFX
 
 Fixes Books credential refresh for the same venue and character. Saves unsent observations in a persistent, credential-free local outbox before sending; reloads retain original IDs and frozen report contents, with server duplicate protection and acknowledgement-based cleanup. Preserves the ANARCHY theme, all gameplay and existing controls.
 Focused Books credential, storage, actual collector and fresh-process backend recovery tests passed with compiled preservation. Physical multiplayer and audio acceptance remain separate.
+
+Applies the reviewed ANARCHY management, Pool, Blackjack dealer and Arcade layouts. Keeps games in separate native windows, all six Blackjack stations and ten Hold'em stations, original controls, furniture recognition, audio and input behavior. Retains the durable Books reporting fixes.
+Current complete native window, callback, seat, input-policy, management and shared-frame checks passed. Physical in-game acceptance remains separate.

@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.348.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.349.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -36,11 +36,11 @@ there are no separate game ZIP, script or folder-selection steps. First-time
 preparation shows progress and verifies every original file; later launches
 reuse persistent caches. Character saves and existing game mappings are preserved.
 
-Version `0.1.348.0` also reuses the running XIVLauncher/Dalamud .NET runtime for
+The client also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.348.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.349.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -57,35 +57,25 @@ Run `node server.mjs` locally; `PORT` defaults to 8080. Run its route checks wit
 `/healthz`; the service serves only fixed public documents/feed routes and fixed
 GitHub release redirects.
 
-## Native tablet
+## Native management and independent games
 
-One persistent native tablet contains Home, Venue, Games, Music, Cinema, Lights
-and Settings with shared navigation and Back. Pages keep the same size and
-position. Home returns to the profile; the top rocker locks position and the
-side rocker enables Do Not Disturb. Page changes preserve music, sessions,
-game state and Cinema drafts, while releasing captured input. Original feature
-controls and explicit Exit, Leave and Stop actions remain available.
+The management tablet has horizontal Home, Venue, Games, Music, Cinema, Lights
+and Settings navigation, wrapping when needed. Its outer size and position stay
+stable; Home, Back, position lock and DND retain their existing behavior. Home
+keeps the real venue pass, balances and independent station switch, with venue
+tasks and workspaces beside one another. The complete role-filtered venue index
+opens the original forms and tools.
 
-## Games library
+Games launch into their own native windows with independent placement, input
+and lifecycle. Pool places the browser and turn strip above its original board
+and the original spin/shot controls below. Blackjack keeps six indexed stations
+and a Round/Bank/Payouts console with complete recovery controls. All ten Hold'em
+stations remain. Arcade keeps its original center display and controls, with a
+compact eight-title shelf and foldable player/guide panels.
 
-Games uses full-width rows of title-and-description cards in the native ANARCHY
-theme, with up to four columns. The grid reduces its column count when space
-or text size requires it. Existing game routes, venue and role checks, controls,
-music and running sessions are retained; the tablet keeps its size and position.
-
-## Menu layout
-
-Tablet menus share green title-and-description cards with feature icons and
-responsive rows of up to four columns. Home contains quick apps; venue, owner
-and staff controls remain under Venue. Existing game routes, role checks,
-playback, queues, forms and game controls are retained inside the same tablet.
-
-## Tablet preview styling
-
-The native tablet follows the approved green preview more closely, with a
-compact stacked icon rail, clearer title and eyebrow headings, jade-gradient
-surfaces and refined menu-card typography. Existing feature controls and the
-persistent tablet's stable outer geometry are retained.
+Original gameplay, role gates, artwork, credits, sessions, audio and managed
+assets remain. Current native window, callback, seat and shared-frame checks
+are separate from physical FFXIV acceptance.
 
 ## ANARCHY watermark
 
