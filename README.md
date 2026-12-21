@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.349.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.350.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -40,7 +40,7 @@ The client also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.349.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.350.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -131,3 +131,9 @@ Fresh verification for this exact client: all 28 current game regression groups 
 
 Fixes Books credential refresh for the same venue and character. Saves unsent observations in a persistent, credential-free local outbox before sending; reloads retain original IDs and frozen report contents, with server duplicate protection and acknowledgement-based cleanup. Preserves the ANARCHY theme, all gameplay and existing controls.
 Physical in-game acceptance remains separate from native UI checks.
+
+## Recovery update 0.1.350.0
+
+Fixes Roulette launch feedback, authorized Bingo caller setup and DJ Deck clipping. Preserves all controls, six Blackjack seats, ten Hold'em seats, independent game windows and the ANARCHY theme.
+
+Games retain their original venue, role and furniture requirements. Failed Roulette launches now show the exact reason in Games with Retry; authorized Bingo callers can use the original explicit setup/claim flow before private desk data arrives. No round is opened automatically. Focused isolated tests remain separate from physical FFXIV acceptance.

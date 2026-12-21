@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`f221f1c136a07d758dd87cabf70df81ce2bff01eedc4ad5cf9ac16994d5e98b4`.
+`770d22afb10691afcbb2fb955bc5ca7912e8ffb1dc82005207204b25a010d0fb`.
 
-The native client is version `0.1.349.0`, listed under author **ANARCHY**.
+The native client is version `0.1.350.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -64,3 +64,6 @@ Focused Books credential, storage, actual collector and fresh-process backend re
 
 Applies the reviewed ANARCHY management, Pool, Blackjack dealer and Arcade layouts. Keeps games in separate native windows, all six Blackjack stations and ten Hold'em stations, original controls, furniture recognition, audio and input behavior. Retains the durable Books reporting fixes.
 Current complete native window, callback, seat, input-policy, management and shared-frame checks passed. Physical in-game acceptance remains separate.
+
+Fixes Roulette launch feedback, authorized Bingo caller setup and DJ Deck clipping. Preserves all controls, six Blackjack seats, ten Hold'em seats, independent game windows and the ANARCHY theme.
+Current focused readiness, caller-contract and full hosted Deck checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.
