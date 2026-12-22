@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`fd3a2c7c3a53d074affaf0050af9bfa2461de4e1f53e7b5feac45e1f96c18929`.
+`0cbae2a64b31a6a7e3737c4edebe1b2533284d5862b7773b8126ed0302d25ce8`.
 
-The native client is version `0.1.352.0`, listed under author **ANARCHY**.
+The native client is version `0.1.353.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -73,3 +73,6 @@ Current native app Home, original-route/control, stable-geometry and state-prese
 
 Adds owner sign-in before the tablet when no verified owner session is available, with Continue as guest and Home after login. Refines Home to the approved six-app design with sharp native vector icons, matching Segoe UI typography, compact venue access and a full-width independent radio switch. Retains all venue controls, standalone games, six Blackjack seats, ten Hold'em seats and previous recovery fixes.
 Current owner-first sign-in, vector Home, original-route/control, stable-geometry and state-preservation checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.
+
+Removes retired radio-provider and venue branding from setup examples, URLs, fallback hosts and legacy default lists. Preserves custom radio settings, all controls, owner sign-in, the approved Home design and Segoe UI typography, and every independent game.
+Current clean-client payload, independent endpoint preservation and retained native feature checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.

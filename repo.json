@@ -3,7 +3,7 @@
     "Author": "ANARCHY",
     "Name": "ANARCHY",
     "InternalName": "ANARCHY",
-    "AssemblyVersion": "0.1.352.0",
+    "AssemblyVersion": "0.1.353.0",
     "Description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,14 +19,14 @@
       "playersync"
     ],
     "RepoUrl": "https://github.com/Grenny-png/ANARCHY-Distribution",
-    "Changelog": "Adds owner sign-in before the tablet when no verified owner session is available, with Continue as guest and Home after login. Refines Home to the approved six-app design with sharp native vector icons, matching Segoe UI typography, compact venue access and a full-width independent radio switch. Retains all venue controls, standalone games, six Blackjack seats, ten Hold'em seats and previous recovery fixes.",
+    "Changelog": "Removes retired radio-provider and venue branding from setup examples, URLs, fallback hosts and legacy default lists. Preserves custom radio settings, all controls, owner sign-in, the approved Home design and Segoe UI typography, and every independent game.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "TestingAssemblyVersion": null,
-    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/ANARCHY.zip",
-    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/ANARCHY.zip",
-    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/ANARCHY.zip",
-    "LastUpdate": 1797978950,
+    "DownloadLinkInstall": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/ANARCHY.zip",
+    "DownloadLinkUpdate": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/ANARCHY.zip",
+    "DownloadLinkTesting": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/ANARCHY.zip",
+    "LastUpdate": 1797981019,
     "AcceptsFeedback": false
   }
 ]

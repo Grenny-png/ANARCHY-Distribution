@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.352.0",
+  "version": "0.1.353.0",
   "dalamudApiLevel": 15,
   "internalName": "ANARCHY",
   "platform": "Windows x64",
@@ -9,31 +9,31 @@
   "feedAlias": "https://anarchgith.grenny.lol/plugin/repo.json",
   "manualFallbackFeedUrl": "https://raw.githubusercontent.com/Grenny-png/ANARCHY-Distribution/refs/heads/codex/initial-release/repo.json",
   "backendUrl": "https://aportal.grenny.lol",
-  "releaseTag": "v0.1.352.0",
+  "releaseTag": "v0.1.353.0",
   "assets": [
     {
       "name": "ANARCHY.zip",
-      "sha256": "55e8b388c767477d909173d0d3e20a72897990d8755db9aa0839af72985179a2",
-      "bytes": 343446288,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/ANARCHY.zip"
+      "sha256": "390a20c2f81d4fa6dd41d953e8abe021d80304c6b589f9cf3769be9acf378a8d",
+      "bytes": 343446404,
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/ANARCHY.zip"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "8a885f43033c74e06367e0d57e84d3cbbf9ec6f1471b0e4d9b9e11947012dd38",
+      "sha256": "3cec575ad46b83fc442512f95dd41af4852d39f699582463ee58cbd3a68ca97b",
       "bytes": 271,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/SHA256SUMS.txt"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/SHA256SUMS.txt"
     },
     {
       "name": "PsyDoom-native-source.zip",
       "sha256": "ff492148cd5a019885958ebf566932a3ad2e35ae7d76ab64de6e9dfcd7ee373f",
       "bytes": 12314314,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/PsyDoom-native-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/PsyDoom-native-source.zip"
     },
     {
       "name": "UnityDoorstop-v4.6.0-source.zip",
       "sha256": "164e4aae20a5cb727628602fe948c8b8e41197aa9b8bb4f1d7385d108fffdca7",
       "bytes": 113747,
-      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.352.0/UnityDoorstop-v4.6.0-source.zip"
+      "url": "https://github.com/Grenny-png/ANARCHY-Distribution/releases/download/v0.1.353.0/UnityDoorstop-v4.6.0-source.zip"
     }
   ],
   "componentSourceAccess": {
@@ -101,14 +101,16 @@
     "ownerSignInFirst": true,
     "nativeVectorHomeGlyphs": true,
     "ownerAuthorityPreserved": true,
-    "nativeHomeTypography": true
+    "nativeHomeTypography": true,
+    "independentClientBranding": true,
+    "independentEndpointPreservation": true
   },
   "packageVerificationPending": false,
   "description": "Bring your venue to life with games, music, cinema, lighting and shared activities. Manage your venue through the ANARCHY portal.",
   "punchline": "Games, music and venue tools for FFXIV.",
   "clientAssembly": {
-    "sha256": "fd3a2c7c3a53d074affaf0050af9bfa2461de4e1f53e7b5feac45e1f96c18929",
-    "version": "0.1.352.0",
+    "sha256": "0cbae2a64b31a6a7e3737c4edebe1b2533284d5862b7773b8126ed0302d25ce8",
+    "version": "0.1.353.0",
     "dalamudApiLevel": 15
   },
   "verification": {
@@ -119,7 +121,7 @@
     "packageFeedAndDllMetadataMatch": true,
     "changedPackageEntries": 5,
     "otherPackageEntriesUnchanged": 176,
-    "currentNativeSuites": 14,
+    "currentNativeSuites": 5,
     "blackjackSeats": 6,
     "holdemSeats": 10,
     "physicalFFXIVAcceptance": false
@@ -171,6 +173,19 @@
       "changedPackageEntries": 5,
       "otherPackageEntriesUnchanged": 176,
       "currentNativeSuites": 12,
+      "blackjackSeats": 6,
+      "holdemSeats": 10,
+      "physicalFFXIVAcceptance": false
+    },
+    "0.1.352.0": {
+      "embeddedResourceCount": 332,
+      "allEmbeddedResourceBytesUnchanged": true,
+      "assemblyReferencesUnchanged": true,
+      "compiledMethodScopeReviewed": true,
+      "packageFeedAndDllMetadataMatch": true,
+      "changedPackageEntries": 5,
+      "otherPackageEntriesUnchanged": 176,
+      "currentNativeSuites": 14,
       "blackjackSeats": 6,
       "holdemSeats": 10,
       "physicalFFXIVAcceptance": false
