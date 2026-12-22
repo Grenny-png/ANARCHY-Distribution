@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`525661659fbac762a8f1e8d5752dbee2be529c153dce9ee2f229cefadd2993f5`.
+`fd3a2c7c3a53d074affaf0050af9bfa2461de4e1f53e7b5feac45e1f96c18929`.
 
-The native client is version `0.1.351.0`, listed under author **ANARCHY**.
+The native client is version `0.1.352.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -70,3 +70,6 @@ Current focused readiness, caller-contract and full hosted Deck checks passed, w
 
 Introduces the ANARCHY app Home screen with six native apps and center Home navigation. Keeps tablet placement stable, all features and controls, independent game windows, six Blackjack seats, ten Hold'em seats and the 350 recovery fixes.
 Current native app Home, original-route/control, stable-geometry and state-preservation checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.
+
+Adds owner sign-in before the tablet when no verified owner session is available, with Continue as guest and Home after login. Refines Home to the approved six-app design with sharp native vector icons, matching Segoe UI typography, compact venue access and a full-width independent radio switch. Retains all venue controls, standalone games, six Blackjack seats, ten Hold'em seats and previous recovery fixes.
+Current owner-first sign-in, vector Home, original-route/control, stable-geometry and state-preservation checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.

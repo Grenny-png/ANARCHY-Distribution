@@ -10,7 +10,7 @@ https://anarchgith.grenny.lol/repo.json
 2. Open `/xlsettings`, select **Experimental**, add the URL under **Custom Plugin Repositories**, and save.
 3. Open `/xlplugins`, find **ANARCHY**, and install it. Open the plugin with `/anarchy`.
 
-The release targets Windows x64, Dalamud API 15 and version `0.1.351.0`.
+The release targets Windows x64, Dalamud API 15 and version `0.1.352.0`.
 This repository contains the public installation feed, release information and
 credits. The main application source repository is private. Binaries are attached
 to [GitHub Releases](https://github.com/Grenny-png/ANARCHY-Distribution/releases),
@@ -40,7 +40,7 @@ The client also reuses the running XIVLauncher/Dalamud .NET runtime for
 isolated arcade helpers where its standard layout is present. Original controls,
 captured-mouse release, original artwork and game rules are retained.
 Author **ANARCHY** and Description/Punchline retain their exact values.
-Use `ANARCHY.zip` from `v0.1.351.0`; earlier release assets are immutable.
+Use `ANARCHY.zip` from `v0.1.352.0`; earlier release assets are immutable.
 Game originals are delivered separately from the plugin ZIP. Profiles, saves,
 imported music and account credentials are not included.
 
@@ -143,3 +143,9 @@ Games retain their original venue, role and furniture requirements. Failed Roule
 Introduces the ANARCHY app Home screen with six native apps and center Home navigation. Keeps tablet placement stable, all features and controls, independent game windows, six Blackjack seats, ten Hold'em seats and the 350 recovery fixes.
 
 Six native apps replace the permanent top navigation strip. The center Home button returns to the app grid; Back, position lock and Do Not Disturb remain available. Original venue tools and role checks, background music and page/session state are retained. Games keep their independent windows and original venue/furniture gates. The 350 recovery fixes remain intact. Native fixtures remain separate from physical FFXIV acceptance.
+
+## Owner sign-in and Home update 0.1.352.0
+
+Adds owner sign-in before the tablet when no verified owner session is available, with Continue as guest and Home after login. Refines Home to the approved six-app design with sharp native vector icons, matching Segoe UI typography, compact venue access and a full-width independent radio switch. Retains all venue controls, standalone games, six Blackjack seats, ten Hold'em seats and previous recovery fixes.
+
+Owner sign-in is presented before Home with an explicit guest route and unchanged owner authority. The approved jade Home uses six sharp native mint vector glyphs, native Segoe typography, a compact venue chip and a full-width responsive app grid. The center Home button returns to the apps; Back, position lock and Do Not Disturb remain available. Original venue tools and role checks, background music and page/session state are retained. Games keep their independent windows and original venue/furniture gates. The 351 Home and 350 recovery behavior remain intact. Native fixtures remain separate from physical FFXIV acceptance.
