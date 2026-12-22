@@ -1,9 +1,9 @@
 # ANARCHY public distribution
 
 Client assembly SHA256:
-`770d22afb10691afcbb2fb955bc5ca7912e8ffb1dc82005207204b25a010d0fb`.
+`525661659fbac762a8f1e8d5752dbee2be529c153dce9ee2f229cefadd2993f5`.
 
-The native client is version `0.1.350.0`, listed under author **ANARCHY**.
+The native client is version `0.1.351.0`, listed under author **ANARCHY**.
 Description and Punchline retain their exact values from the previous release.
 
 Automatic cabinet preparation for approved PsyDoom and Liminascent originals
@@ -67,3 +67,6 @@ Current complete native window, callback, seat, input-policy, management and sha
 
 Fixes Roulette launch feedback, authorized Bingo caller setup and DJ Deck clipping. Preserves all controls, six Blackjack seats, ten Hold'em seats, independent game windows and the ANARCHY theme.
 Current focused readiness, caller-contract and full hosted Deck checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.
+
+Introduces the ANARCHY app Home screen with six native apps and center Home navigation. Keeps tablet placement stable, all features and controls, independent game windows, six Blackjack seats, ten Hold'em seats and the 350 recovery fixes.
+Current native app Home, original-route/control, stable-geometry and state-preservation checks passed, with compiled preservation of unrelated features. Physical in-game acceptance remains separate.
